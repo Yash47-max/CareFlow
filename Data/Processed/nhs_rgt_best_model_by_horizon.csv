@@ -1,0 +1,4 @@
+horizon_months,model,MAE,RMSE,MAPE_percent,mean_error
+1,Holt-Winters Additive,317.43,382.2,2.85,-52.9
+2,Holt-Winters Additive,338.49,415.62,3.07,-109.24
+3,Holt-Winters Additive,320.06,413.56,2.87,-160.6

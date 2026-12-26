@@ -1,0 +1,4 @@
+horizon_months,observations,MAE,RMSE,MAPE_percent,mean_error
+1,24,320.96,374.3,2.89,-47.82
+2,24,327.72,396.65,2.97,-94.06
+3,24,320.86,412.26,2.88,-144.48

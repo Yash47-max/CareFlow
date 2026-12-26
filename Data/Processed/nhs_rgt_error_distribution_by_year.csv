@@ -1,0 +1,43 @@
+target_year,horizon_months,model,observations,MAE,RMSE,MAPE,mean_error
+2020,1,3-month Moving Average,5,685.07,739.86,9.41,276.67
+2020,1,Holt-Winters Additive,5,677.3,812.71,8.87,171.55
+2020,2,3-month Moving Average,5,976.0,1160.18,13.28,95.73
+2020,2,Holt-Winters Additive,5,999.44,1152.63,13.43,250.1
+2020,3,3-month Moving Average,5,1119.27,1265.01,15.22,-180.6
+2020,3,Holt-Winters Additive,5,1257.18,1486.81,17.14,98.96
+2021,1,3-month Moving Average,12,913.83,1140.08,11.22,-368.22
+2021,1,Holt-Winters Additive,12,692.91,846.22,8.98,-202.99
+2021,2,3-month Moving Average,12,1174.03,1487.4,14.4,-557.58
+2021,2,Holt-Winters Additive,12,973.71,1250.81,11.89,-429.4
+2021,3,3-month Moving Average,12,1386.72,1761.48,16.96,-698.56
+2021,3,Holt-Winters Additive,12,1158.72,1650.09,14.05,-666.78
+2022,1,3-month Moving Average,12,539.44,676.17,5.49,-225.5
+2022,1,Holt-Winters Additive,12,345.14,399.14,3.52,-185.39
+2022,2,3-month Moving Average,12,690.5,758.33,7.11,-255.61
+2022,2,Holt-Winters Additive,12,460.09,561.07,4.7,-292.9
+2022,3,3-month Moving Average,12,707.44,790.14,7.28,-265.06
+2022,3,Holt-Winters Additive,12,641.28,753.63,6.57,-312.88
+2023,1,3-month Moving Average,12,562.03,613.1,5.8,68.75
+2023,1,Holt-Winters Additive,12,342.04,438.38,3.58,91.94
+2023,2,3-month Moving Average,12,512.19,553.61,5.29,53.14
+2023,2,Holt-Winters Additive,12,346.16,395.03,3.57,87.99
+2023,3,3-month Moving Average,12,404.17,480.14,4.19,37.5
+2023,3,Holt-Winters Additive,12,250.81,329.46,2.54,89.2
+2024,1,3-month Moving Average,12,275.83,370.67,2.61,-146.11
+2024,1,Holt-Winters Additive,12,275.31,348.78,2.66,-81.64
+2024,2,3-month Moving Average,12,249.97,373.12,2.34,-206.97
+2024,2,Holt-Winters Additive,12,320.51,386.78,3.12,-110.82
+2024,3,3-month Moving Average,12,343.17,424.28,3.24,-276.06
+2024,3,Holt-Winters Additive,12,425.28,459.1,4.08,-187.88
+2025,1,3-month Moving Average,12,507.17,601.03,4.84,-46.22
+2025,1,Holt-Winters Additive,12,234.87,315.28,2.23,-20.74
+2025,2,3-month Moving Average,12,522.83,621.05,5.01,-73.06
+2025,2,Holt-Winters Additive,12,331.52,379.82,3.17,-46.86
+2025,3,3-month Moving Average,12,531.14,612.25,5.07,-92.69
+2025,3,Holt-Winters Additive,12,248.93,346.58,2.41,-42.85
+2026,1,3-month Moving Average,11,486.39,596.56,4.18,-228.27
+2026,1,Holt-Winters Additive,11,427.03,457.51,3.71,-83.47
+2026,2,3-month Moving Average,11,536.67,633.92,4.6,-297.88
+2026,2,Holt-Winters Additive,11,366.79,467.33,3.15,-197.3
+2026,3,3-month Moving Average,11,580.03,640.57,4.98,-364.45
+2026,3,Holt-Winters Additive,11,396.29,481.57,3.34,-273.19

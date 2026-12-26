@@ -1,0 +1,139 @@
+provider_code,provider_name,reporting_month,type1_attendances,data_source
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-06-01,9126.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-07-01,9344.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-08-01,8505.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-09-01,8777.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-10-01,9257.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-11-01,9105.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2015-12-01,9093.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-01-01,9153.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-02-01,9112.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-03-01,9993.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-04-01,8889.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-05-01,9829.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-06-01,9132.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-07-01,10081.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-08-01,9040.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-09-01,9345.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-10-01,9708.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-11-01,9273.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2016-12-01,9127.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-01-01,8801.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-02-01,8094.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-03-01,9567.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-04-01,9373.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-05-01,9954.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-06-01,10047.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-07-01,10253.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-08-01,9451.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-09-01,9385.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-10-01,10195.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-11-01,10153.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2017-12-01,9740.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-01-01,9522.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-02-01,8877.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-03-01,10125.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-04-01,9315.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-05-01,10313.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-06-01,10166.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-07-01,10396.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-08-01,9662.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-09-01,9638.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-10-01,10193.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-11-01,10377.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2018-12-01,10069.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-01-01,10815.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-02-01,9930.0,NHSRdatasets
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-03-01,10987.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-04-01,10412.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-05-01,10781.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-06-01,10593.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-07-01,10487.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-08-01,9661.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-09-01,10633.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-10-01,10295.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-11-01,10284.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2019-12-01,9970.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-01-01,9553.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-02-01,9223.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-03-01,7248.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-04-01,5045.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-05-01,6796.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-06-01,7168.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-07-01,7891.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-08-01,8306.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-09-01,7516.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-10-01,7412.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-11-01,6795.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2020-12-01,6551.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-01-01,5447.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-02-01,6320.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-03-01,7920.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-04-01,8628.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-05-01,9306.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-06-01,9768.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-07-01,9398.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-08-01,8915.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-09-01,9509.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-10-01,9885.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-11-01,9146.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2021-12-01,8578.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-01-01,8691.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-02-01,8750.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-03-01,10116.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-04-01,9097.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-05-01,10249.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-06-01,9898.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-07-01,9880.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-08-01,9148.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-09-01,9275.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-10-01,10226.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-11-01,10123.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2022-12-01,10519.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-01-01,9198.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-02-01,9280.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-03-01,10272.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-04-01,9043.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-05-01,10249.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-06-01,9998.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-07-01,10187.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-08-01,9340.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-09-01,9653.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-10-01,10219.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-11-01,10314.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2023-12-01,9569.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-01-01,10028.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-02-01,9810.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-03-01,10439.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-04-01,9929.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-05-01,10313.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-06-01,10072.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-07-01,10480.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-08-01,10138.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-09-01,10326.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-10-01,11235.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-11-01,10816.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2024-12-01,10649.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-01-01,9799.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-02-01,9643.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-03-01,10973.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-04-01,10171.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-05-01,10784.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-06-01,10891.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-07-01,11115.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-08-01,10179.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-09-01,10918.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-10-01,11309.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-11-01,11116.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2025-12-01,10979.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-01-01,11197.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-02-01,10319.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-03-01,11693.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-04-01,11222.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-05-01,11679.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-06-01,12015.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-07-01,11653.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-08-01,11141.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-09-01,11809.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-10-01,12690.0,NHS England provider-level files
+RGT,Cambridge University Hospitals NHS Foundation Trust,2026-11-01,12274.0,NHS England provider-level files

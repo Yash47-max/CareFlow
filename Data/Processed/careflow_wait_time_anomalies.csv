@@ -1,0 +1,1336 @@
+VMONTH,VDAYR,REGION,REGION_NAME,ARRTIME,ARRIVAL_HOUR,WAITTIME,LOV,IMMEDR,TRIAGE_CATEGORY,ADMITHOS,PATWT,ADISP,DISCHARGE_DESTINATION,BOARDED,ANOMALY
+9,4,1,Northeast,532.0,5.0,109.0,113.0,3,Urgent,0,3665.5696,,,,True
+10,1,1,Northeast,939.0,9.0,126.0,193.0,5,Nonurgent,0,3665.5696,,,,True
+10,2,1,Northeast,827.0,8.0,94.0,209.0,3,Urgent,0,3665.5696,,,,True
+10,2,1,Northeast,1523.0,15.0,105.0,149.0,-8,Unknown,0,3665.5696,,,,True
+10,3,1,Northeast,2152.0,21.0,208.0,264.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,4,1,Northeast,2.0,0.0,830.0,1032.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,6,1,Northeast,1316.0,13.0,91.0,183.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,1,1,Northeast,1445.0,14.0,99.0,353.0,3,Urgent,0,3665.5696,,,,True
+10,3,1,Northeast,2036.0,20.0,222.0,371.0,-8,Unknown,0,3665.5696,,,,True
+10,4,1,Northeast,1506.0,15.0,161.0,272.0,3,Urgent,0,3665.5696,,,,True
+10,5,1,Northeast,1352.0,13.0,99.0,254.0,3,Urgent,0,3665.5696,,,,True
+10,5,1,Northeast,1909.0,19.0,92.0,366.0,2,Emergent,0,3665.5696,,,,True
+10,6,1,Northeast,1337.0,13.0,181.0,381.0,3,Urgent,0,3665.5696,,,,True
+10,7,1,Northeast,1106.0,11.0,134.0,383.0,3,Urgent,0,3665.5696,,,,True
+10,7,1,Northeast,1609.0,16.0,129.0,324.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,1,1,Northeast,1242.0,12.0,102.0,473.0,3,Urgent,0,3665.5696,,,,True
+10,1,1,Northeast,1702.0,17.0,151.0,337.0,-8,Unknown,0,3665.5696,,,,True
+10,1,1,Northeast,2208.0,22.0,158.0,266.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,2,1,Northeast,704.0,7.0,102.0,265.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,1,1,Northeast,2208.0,22.0,158.0,266.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,2,1,Northeast,704.0,7.0,102.0,265.0,4,Semi-Urgent,0,3665.5696,,,,True
+10,3,1,Northeast,1309.0,13.0,181.0,285.0,-9,Blank,0,3665.5696,,,,True
+10,6,1,Northeast,1209.0,12.0,183.0,183.0,-9,Blank,1,3665.5696,1.0,Home/Residence,0.0,True
+8,2,1,Northeast,1546.0,15.0,201.0,326.0,-8,Unknown,0,1666.4277,,,,True
+8,6,1,Northeast,1536.0,15.0,301.0,922.0,-8,Unknown,0,5554.7593,,,,True
+8,3,1,Northeast,1203.0,12.0,97.0,360.0,-8,Unknown,0,5554.7593,,,,True
+8,2,1,Northeast,1033.0,10.0,728.0,,-8,Unknown,1,5554.7593,1.0,Home/Residence,,True
+8,4,1,Northeast,1219.0,12.0,147.0,682.0,-8,Unknown,0,5554.7593,,,,True
+8,5,1,Northeast,1253.0,12.0,113.0,474.0,-8,Unknown,0,5554.7593,,,,True
+8,6,1,Northeast,1331.0,13.0,196.0,324.0,-8,Unknown,0,5554.7593,,,,True
+8,6,1,Northeast,2036.0,20.0,176.0,525.0,-8,Unknown,0,5554.7593,,,,True
+8,2,1,Northeast,1210.0,12.0,312.0,395.0,-8,Unknown,0,5554.7593,,,,True
+8,2,1,Northeast,2129.0,21.0,179.0,386.0,-8,Unknown,0,5554.7593,,,,True
+8,5,1,Northeast,1659.0,16.0,100.0,304.0,-8,Unknown,0,5554.7593,,,,True
+11,5,1,Northeast,2225.0,22.0,100.0,257.0,4,Semi-Urgent,0,6026.7573,,,,True
+10,2,1,Northeast,19.0,0.0,284.0,339.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,3,1,Northeast,58.0,0.0,162.0,193.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,4,1,Northeast,1230.0,12.0,155.0,209.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,5,1,Northeast,644.0,6.0,317.0,646.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,7,1,Northeast,6.0,0.0,304.0,334.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,7,1,Northeast,647.0,6.0,278.0,465.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,7,1,Northeast,1341.0,13.0,378.0,411.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,1,1,Northeast,32.0,0.0,98.0,146.0,7,ED Does Not Conduct Triage,1,2499.6416,4.0,Other,0.0,True
+10,1,1,Northeast,748.0,7.0,140.0,175.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+11,5,1,Northeast,936.0,9.0,221.0,295.0,7,ED Does Not Conduct Triage,0,2499.6416,,,,True
+10,4,1,Northeast,1648.0,16.0,152.0,212.0,7,ED Does Not Conduct Triage,0,1388.6898,,,,True
+10,4,1,Northeast,1938.0,19.0,124.0,808.0,7,ED Does Not Conduct Triage,0,1388.6898,,,,True
+10,2,1,Northeast,1118.0,11.0,110.0,127.0,7,ED Does Not Conduct Triage,0,1388.6898,,,,True
+11,5,1,Northeast,1247.0,12.0,131.0,221.0,7,ED Does Not Conduct Triage,0,1388.6898,,,,True
+11,6,1,Northeast,56.0,0.0,104.0,161.0,7,ED Does Not Conduct Triage,0,1388.6898,,,,True
+11,2,1,Northeast,55.0,0.0,130.0,177.0,7,ED Does Not Conduct Triage,0,1388.6898,,,,True
+9,2,1,Northeast,1159.0,11.0,93.0,1924.0,3,Urgent,0,29259.133,,,,True
+9,2,1,Northeast,2102.0,21.0,117.0,1224.0,2,Emergent,1,29259.133,1.0,Home/Residence,718.0,True
+9,3,1,Northeast,1455.0,14.0,117.0,224.0,3,Urgent,0,29259.133,,,,True
+9,5,1,Northeast,1134.0,11.0,184.0,1020.0,2,Emergent,1,29259.133,1.0,Home/Residence,155.0,True
+9,5,1,Northeast,2237.0,22.0,130.0,213.0,3,Urgent,0,29259.133,,,,True
+10,3,1,Northeast,1826.0,18.0,146.0,229.0,3,Urgent,0,29259.133,,,,True
+10,4,1,Northeast,1137.0,11.0,145.0,182.0,3,Urgent,0,29259.133,,,,True
+10,7,1,Northeast,2223.0,22.0,291.0,660.0,3,Urgent,0,29259.133,,,,True
+10,5,1,Northeast,1632.0,16.0,230.0,444.0,3,Urgent,0,29259.133,,,,True
+10,6,1,Northeast,1134.0,11.0,99.0,405.0,2,Emergent,1,29259.133,4.0,Other,,True
+10,2,1,Northeast,1824.0,18.0,102.0,2824.0,1,Immediate,1,29259.133,1.0,Home/Residence,2470.0,True
+10,4,1,Northeast,2357.0,23.0,128.0,372.0,3,Urgent,0,29259.133,,,,True
+10,1,1,Northeast,2142.0,21.0,134.0,217.0,3,Urgent,0,29259.133,,,,True
+9,5,1,Northeast,2114.0,21.0,162.0,398.0,3,Urgent,0,6443.946,,,,True
+10,6,1,Northeast,1006.0,10.0,160.0,276.0,3,Urgent,0,6443.946,,,,True
+10,7,1,Northeast,1538.0,15.0,113.0,300.0,5,Nonurgent,0,6443.946,,,,True
+10,2,1,Northeast,2012.0,20.0,271.0,329.0,4,Semi-Urgent,0,6443.946,,,,True
+3,2,1,Northeast,1950.0,19.0,272.0,295.0,3,Urgent,0,37281.82,,,,True
+3,3,1,Northeast,943.0,9.0,97.0,152.0,4,Semi-Urgent,0,14061.93,,,,True
+3,3,1,Northeast,1743.0,17.0,145.0,341.0,3,Urgent,0,14061.93,,,,True
+3,7,1,Northeast,1753.0,17.0,166.0,340.0,4,Semi-Urgent,0,29225.377,,,,True
+3,3,1,Northeast,2352.0,23.0,104.0,163.0,4,Semi-Urgent,0,29225.377,,,,True
+3,5,1,Northeast,2120.0,21.0,159.0,348.0,4,Semi-Urgent,0,29225.377,,,,True
+4,3,1,Northeast,2031.0,20.0,159.0,278.0,3,Urgent,0,29225.377,,,,True
+2,6,1,Northeast,1232.0,12.0,156.0,418.0,2,Emergent,0,1191.5264,,,,True
+2,7,1,Northeast,59.0,0.0,99.0,138.0,-8,Unknown,0,1191.5264,,,,True
+2,7,1,Northeast,1300.0,13.0,96.0,103.0,4,Semi-Urgent,0,1191.5264,,,,True
+1,3,1,Northeast,1032.0,10.0,152.0,264.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+1,5,1,Northeast,1845.0,18.0,126.0,242.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+1,3,1,Northeast,1016.0,10.0,102.0,281.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,3,1,Northeast,949.0,9.0,153.0,171.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,3,1,Northeast,1319.0,13.0,105.0,498.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,4,1,Northeast,1717.0,17.0,102.0,192.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,3,1,Northeast,1639.0,16.0,116.0,144.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,5,1,Northeast,1400.0,14.0,100.0,698.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,6,1,Northeast,1032.0,10.0,97.0,138.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,6,1,Northeast,1920.0,19.0,181.0,258.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+2,6,1,Northeast,2115.0,21.0,110.0,230.0,7,ED Does Not Conduct Triage,0,4169.6772,,,,True
+1,4,1,Northeast,1243.0,12.0,122.0,1334.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+1,5,1,Northeast,1429.0,14.0,137.0,346.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+1,6,1,Northeast,1331.0,13.0,91.0,229.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+1,1,1,Northeast,244.0,2.0,178.0,2490.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+1,3,1,Northeast,2223.0,22.0,767.0,2062.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+2,6,1,Northeast,2009.0,20.0,171.0,883.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+2,3,1,Northeast,2329.0,23.0,111.0,196.0,7,ED Does Not Conduct Triage,0,2382.6729,,,,True
+1,7,1,Northeast,1359.0,13.0,161.0,166.0,7,ED Does Not Conduct Triage,0,714.8019,,,,True
+2,3,1,Northeast,1303.0,13.0,91.0,97.0,7,ED Does Not Conduct Triage,0,714.8019,,,,True
+2,5,1,Northeast,1144.0,11.0,103.0,119.0,7,ED Does Not Conduct Triage,0,714.8019,,,,True
+6,5,1,Northeast,2206.0,22.0,158.0,231.0,4,Semi-Urgent,0,37281.82,,,,True
+4,2,1,Northeast,2340.0,23.0,107.0,289.0,7,ED Does Not Conduct Triage,0,6414.5977,,,,True
+5,7,1,Northeast,100.0,1.0,191.0,679.0,7,ED Does Not Conduct Triage,0,6414.5977,,,,True
+4,3,1,Northeast,2030.0,20.0,107.0,167.0,-8,Unknown,0,1282.9196,,,,True
+4,6,1,Northeast,1322.0,13.0,113.0,148.0,-8,Unknown,0,1282.9196,,,,True
+4,3,1,Northeast,1945.0,19.0,100.0,343.0,-8,Unknown,0,1282.9196,,,,True
+4,7,1,Northeast,1415.0,14.0,96.0,211.0,-8,Unknown,0,1282.9196,,,,True
+4,3,1,Northeast,1034.0,10.0,138.0,325.0,-8,Unknown,1,1282.9196,,,0.0,True
+4,2,1,Northeast,1232.0,12.0,208.0,1560.0,-8,Unknown,0,384.87585,,,,True
+5,2,1,Northeast,1326.0,13.0,145.0,,-8,Unknown,1,384.87585,1.0,Home/Residence,,True
+7,4,1,Northeast,721.0,7.0,117.0,882.0,4,Semi-Urgent,0,26909.488,,,,True
+1,2,1,Northeast,1900.0,19.0,438.0,803.0,3,Urgent,0,11140.921,,,,True
+1,4,1,Northeast,2112.0,21.0,98.0,1535.0,-9,Blank,1,11140.921,,,0.0,True
+1,5,1,Northeast,39.0,0.0,126.0,171.0,2,Emergent,0,11140.921,,,,True
+1,5,1,Northeast,1211.0,12.0,164.0,409.0,3,Urgent,1,11140.921,1.0,Home/Residence,4.0,True
+1,5,1,Northeast,1606.0,16.0,122.0,315.0,3,Urgent,0,11140.921,,,,True
+1,6,1,Northeast,1343.0,13.0,132.0,169.0,4,Semi-Urgent,0,11140.921,,,,True
+1,6,1,Northeast,2248.0,22.0,154.0,315.0,3,Urgent,0,11140.921,,,,True
+1,7,1,Northeast,1325.0,13.0,110.0,143.0,4,Semi-Urgent,0,11140.921,,,,True
+1,7,1,Northeast,1759.0,17.0,213.0,596.0,2,Emergent,1,11140.921,1.0,Home/Residence,0.0,True
+1,2,1,Northeast,1115.0,11.0,120.0,179.0,4,Semi-Urgent,0,11140.921,,,,True
+1,2,1,Northeast,1506.0,15.0,104.0,155.0,2,Emergent,0,11140.921,,,,True
+1,4,1,Northeast,1222.0,12.0,127.0,247.0,3,Urgent,0,11140.921,,,,True
+1,4,1,Northeast,1634.0,16.0,207.0,239.0,3,Urgent,0,11140.921,,,,True
+1,5,1,Northeast,1538.0,15.0,136.0,136.0,3,Urgent,1,11140.921,1.0,Home/Residence,,True
+1,6,1,Northeast,1414.0,14.0,121.0,420.0,3,Urgent,1,11140.921,2.0,Nursing Home,,True
+1,6,1,Northeast,1636.0,16.0,225.0,358.0,4,Semi-Urgent,0,11140.921,,,,True
+1,1,1,Northeast,1833.0,18.0,95.0,329.0,3,Urgent,0,11140.921,,,,True
+1,2,1,Northeast,929.0,9.0,136.0,265.0,4,Semi-Urgent,0,11140.921,,,,True
+1,2,1,Northeast,1940.0,19.0,365.0,757.0,2,Emergent,0,11140.921,,,,True
+1,3,1,Northeast,753.0,7.0,272.0,453.0,3,Urgent,0,11140.921,,,,True
+1,4,1,Northeast,946.0,9.0,116.0,148.0,4,Semi-Urgent,0,11140.921,,,,True
+1,1,1,Northeast,1326.0,13.0,280.0,393.0,3,Urgent,0,11140.921,,,,True
+1,3,1,Northeast,44.0,0.0,230.0,1240.0,3,Urgent,1,11140.921,1.0,Home/Residence,801.0,True
+1,5,1,Northeast,1551.0,15.0,112.0,393.0,3,Urgent,0,11140.921,,,,True
+1,5,1,Northeast,2130.0,21.0,219.0,398.0,3,Urgent,0,11140.921,,,,True
+1,6,1,Northeast,1758.0,17.0,220.0,298.0,4,Semi-Urgent,0,11140.921,,,,True
+11,1,1,Northeast,1833.0,18.0,114.0,155.0,-9,Blank,0,4064.7107,,,,True
+11,2,1,Northeast,1140.0,11.0,116.0,340.0,-8,Unknown,0,4064.7107,,,,True
+11,4,1,Northeast,1254.0,12.0,117.0,289.0,3,Urgent,0,4064.7107,,,,True
+12,5,1,Northeast,837.0,8.0,103.0,503.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,6,1,Northeast,1746.0,17.0,111.0,233.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,1,1,Northeast,1342.0,13.0,168.0,365.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,1,1,Northeast,1750.0,17.0,183.0,625.0,3,Urgent,0,4064.7107,,,,True
+12,3,1,Northeast,1133.0,11.0,228.0,299.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,6,1,Northeast,1826.0,18.0,106.0,168.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,7,1,Northeast,846.0,8.0,110.0,165.0,5,Nonurgent,0,4064.7107,,,,True
+12,1,1,Northeast,1329.0,13.0,125.0,204.0,3,Urgent,0,4064.7107,,,,True
+12,1,1,Northeast,1619.0,16.0,186.0,281.0,3,Urgent,0,4064.7107,,,,True
+12,2,1,Northeast,1710.0,17.0,101.0,141.0,3,Urgent,0,4064.7107,,,,True
+12,3,1,Northeast,1417.0,14.0,127.0,167.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,3,1,Northeast,1853.0,18.0,188.0,206.0,4,Semi-Urgent,0,4064.7107,,,,True
+12,5,1,Northeast,1827.0,18.0,161.0,221.0,3,Urgent,0,4064.7107,,,,True
+12,7,1,Northeast,1236.0,12.0,170.0,264.0,3,Urgent,0,4064.7107,,,,True
+6,2,1,Northeast,1507.0,15.0,93.0,348.0,-9,Blank,0,2511.547,,,,True
+11,2,1,Northeast,1103.0,11.0,134.0,178.0,-8,Unknown,0,6383.8594,,,,True
+11,4,1,Northeast,1916.0,19.0,331.0,497.0,-8,Unknown,0,6383.8594,,,,True
+11,7,1,Northeast,1415.0,14.0,333.0,553.0,-8,Unknown,0,6383.8594,,,,True
+11,1,1,Northeast,929.0,9.0,269.0,352.0,-8,Unknown,1,6383.8594,1.0,Home/Residence,19.0,True
+11,1,1,Northeast,1910.0,19.0,188.0,315.0,-8,Unknown,0,6383.8594,,,,True
+11,3,1,Northeast,1006.0,10.0,434.0,1676.0,-8,Unknown,1,6383.8594,2.0,Nursing Home,1044.0,True
+11,4,1,Northeast,2010.0,20.0,193.0,452.0,-8,Unknown,0,6383.8594,,,,True
+12,5,1,Northeast,1450.0,14.0,341.0,501.0,-8,Unknown,0,6383.8594,,,,True
+12,1,1,Northeast,1211.0,12.0,176.0,221.0,-8,Unknown,0,6383.8594,,,,True
+12,3,1,Northeast,2305.0,23.0,245.0,428.0,-8,Unknown,0,6383.8594,,,,True
+12,5,1,Northeast,1244.0,12.0,158.0,618.0,-8,Unknown,1,6383.8594,1.0,Home/Residence,10.0,True
+12,5,1,Northeast,2319.0,23.0,216.0,434.0,-8,Unknown,0,6383.8594,,,,True
+12,6,1,Northeast,1259.0,12.0,365.0,382.0,-8,Unknown,0,6383.8594,,,,True
+12,7,1,Northeast,1609.0,16.0,195.0,461.0,-8,Unknown,0,6383.8594,,,,True
+12,1,1,Northeast,830.0,8.0,248.0,256.0,-8,Unknown,0,6383.8594,,,,True
+12,1,1,Northeast,1848.0,18.0,124.0,516.0,-8,Unknown,0,6383.8594,,,,True
+12,2,1,Northeast,1046.0,10.0,323.0,729.0,-8,Unknown,1,6383.8594,1.0,Home/Residence,171.0,True
+12,3,1,Northeast,1140.0,11.0,506.0,653.0,-8,Unknown,0,6383.8594,,,,True
+12,4,1,Northeast,1352.0,13.0,352.0,632.0,-8,Unknown,0,6383.8594,,,,True
+12,5,1,Northeast,819.0,8.0,198.0,209.0,-8,Unknown,0,6383.8594,,,,True
+12,6,1,Northeast,1345.0,13.0,94.0,217.0,-8,Unknown,0,6383.8594,,,,True
+12,7,1,Northeast,740.0,7.0,133.0,456.0,-8,Unknown,1,6383.8594,1.0,Home/Residence,97.0,True
+12,1,1,Northeast,2030.0,20.0,110.0,169.0,-8,Unknown,0,6383.8594,,,,True
+11,2,1,Northeast,2117.0,21.0,129.0,373.0,-8,Unknown,0,12672.466,,,,True
+11,3,1,Northeast,1003.0,10.0,627.0,954.0,-8,Unknown,1,12672.466,1.0,Home/Residence,15.0,True
+11,4,1,Northeast,211.0,2.0,206.0,1096.0,-8,Unknown,0,12672.466,,,,True
+12,5,1,Northeast,2242.0,22.0,126.0,704.0,-8,Unknown,0,12672.466,,,,True
+12,7,1,Northeast,1519.0,15.0,176.0,1607.0,-8,Unknown,1,12672.466,1.0,Home/Residence,34.0,True
+12,2,1,Northeast,1419.0,14.0,93.0,408.0,-8,Unknown,0,12672.466,,,,True
+12,1,1,Northeast,1007.0,10.0,127.0,281.0,-8,Unknown,0,12672.466,,,,True
+12,3,1,Northeast,133.0,1.0,99.0,246.0,-8,Unknown,0,12672.466,,,,True
+12,4,1,Northeast,2259.0,22.0,413.0,562.0,-8,Unknown,0,12672.466,,,,True
+12,5,1,Northeast,2155.0,21.0,189.0,275.0,-8,Unknown,0,12672.466,,,,True
+12,6,1,Northeast,2004.0,20.0,281.0,673.0,-8,Unknown,1,12672.466,1.0,Home/Residence,185.0,True
+12,7,1,Northeast,1553.0,15.0,221.0,364.0,-8,Unknown,0,12672.466,,,,True
+11,2,1,Northeast,1332.0,13.0,109.0,269.0,-8,Unknown,0,11535.631,,,,True
+11,3,1,Northeast,602.0,6.0,143.0,584.0,-8,Unknown,0,11535.631,,,,True
+11,3,1,Northeast,2358.0,23.0,103.0,818.0,-8,Unknown,0,11535.631,,,,True
+11,5,1,Northeast,12.0,0.0,127.0,161.0,-8,Unknown,0,11535.631,,,,True
+11,5,1,Northeast,2036.0,20.0,185.0,188.0,-8,Unknown,0,11535.631,,,,True
+11,6,1,Northeast,1618.0,16.0,356.0,404.0,-8,Unknown,0,11535.631,,,,True
+11,7,1,Northeast,1354.0,13.0,513.0,1527.0,-8,Unknown,0,11535.631,,,,True
+11,1,1,Northeast,1236.0,12.0,244.0,452.0,-8,Unknown,1,11535.631,1.0,Home/Residence,,True
+11,3,1,Northeast,1510.0,15.0,145.0,221.0,-8,Unknown,0,11535.631,,,,True
+11,4,1,Northeast,944.0,9.0,148.0,203.0,-8,Unknown,0,11535.631,,,,True
+12,5,1,Northeast,1951.0,19.0,233.0,925.0,-8,Unknown,1,11535.631,1.0,Home/Residence,242.0,True
+12,6,1,Northeast,1658.0,16.0,202.0,416.0,-8,Unknown,0,11535.631,,,,True
+12,7,1,Northeast,1702.0,17.0,130.0,413.0,-8,Unknown,0,11535.631,,,,True
+12,1,1,Northeast,1649.0,16.0,166.0,236.0,-8,Unknown,0,11535.631,,,,True
+12,3,1,Northeast,1259.0,12.0,234.0,339.0,-8,Unknown,0,11535.631,,,,True
+12,4,1,Northeast,116.0,1.0,150.0,298.0,-8,Unknown,0,11535.631,,,,True
+12,4,1,Northeast,2109.0,21.0,155.0,285.0,-8,Unknown,0,11535.631,,,,True
+12,7,1,Northeast,1233.0,12.0,277.0,295.0,-8,Unknown,0,11535.631,,,,True
+12,1,1,Northeast,953.0,9.0,111.0,268.0,-8,Unknown,0,11535.631,,,,True
+12,2,1,Northeast,428.0,4.0,221.0,280.0,-8,Unknown,0,11535.631,,,,True
+12,6,1,Northeast,1551.0,15.0,150.0,419.0,-8,Unknown,0,11535.631,,,,True
+9,3,1,Northeast,1505.0,15.0,156.0,227.0,-8,Unknown,0,5554.7593,,,,True
+9,6,1,Northeast,1551.0,15.0,100.0,344.0,3,Urgent,0,5554.7593,,,,True
+10,3,1,Northeast,139.0,1.0,673.0,849.0,3,Urgent,0,5554.7593,,,,True
+10,5,1,Northeast,527.0,5.0,111.0,174.0,4,Semi-Urgent,0,5554.7593,,,,True
+9,5,1,Northeast,1945.0,19.0,137.0,320.0,3,Urgent,0,1413.1307,,,,True
+10,4,1,Northeast,1725.0,17.0,201.0,230.0,4,Semi-Urgent,0,1413.1307,,,,True
+10,5,1,Northeast,1708.0,17.0,124.0,263.0,3,Urgent,0,1413.1307,,,,True
+10,2,1,Northeast,1025.0,10.0,99.0,333.0,4,Semi-Urgent,0,1413.1307,,,,True
+5,2,1,Northeast,1807.0,18.0,125.0,293.0,3,Urgent,1,10034.034,1.0,Home/Residence,0.0,True
+4,6,1,Northeast,951.0,9.0,95.0,248.0,3,Urgent,0,10034.034,,,,True
+4,6,1,Northeast,1416.0,14.0,118.0,192.0,3,Urgent,0,10034.034,,,,True
+4,4,1,Northeast,2149.0,21.0,114.0,230.0,3,Urgent,0,10034.034,,,,True
+4,5,1,Northeast,2048.0,20.0,240.0,395.0,3,Urgent,0,10034.034,,,,True
+4,5,1,Northeast,1059.0,10.0,166.0,221.0,3,Urgent,0,10034.034,,,,True
+5,4,1,Northeast,1822.0,18.0,99.0,244.0,4,Semi-Urgent,0,10034.034,,,,True
+4,2,1,Northeast,911.0,9.0,132.0,428.0,3,Urgent,0,10034.034,,,,True
+4,1,1,Northeast,1019.0,10.0,91.0,477.0,4,Semi-Urgent,0,10034.034,,,,True
+4,3,1,Northeast,2224.0,22.0,120.0,148.0,4,Semi-Urgent,0,10034.034,,,,True
+4,2,1,Northeast,1727.0,17.0,139.0,286.0,3,Urgent,0,10034.034,,,,True
+4,3,1,Northeast,1803.0,18.0,102.0,407.0,4,Semi-Urgent,0,10034.034,,,,True
+4,1,1,Northeast,313.0,3.0,105.0,172.0,4,Semi-Urgent,0,10034.034,,,,True
+4,6,1,Northeast,2200.0,22.0,126.0,494.0,3,Urgent,1,10034.034,1.0,Home/Residence,0.0,True
+4,5,1,Northeast,1253.0,12.0,386.0,482.0,4,Semi-Urgent,0,10034.034,,,,True
+4,5,1,Northeast,2254.0,22.0,120.0,336.0,3,Urgent,0,10034.034,,,,True
+4,3,1,Northeast,1638.0,16.0,309.0,384.0,3,Urgent,0,10034.034,,,,True
+5,5,1,Northeast,1746.0,17.0,92.0,115.0,3,Urgent,0,10034.034,,,,True
+4,3,1,Northeast,613.0,6.0,102.0,149.0,4,Semi-Urgent,0,10034.034,,,,True
+4,2,1,Northeast,1633.0,16.0,218.0,250.0,4,Semi-Urgent,0,10034.034,,,,True
+5,2,1,Northeast,2113.0,21.0,172.0,490.0,3,Urgent,0,10034.034,,,,True
+4,7,1,Northeast,1142.0,11.0,170.0,198.0,-9,Blank,0,10034.034,,,,True
+5,2,1,Northeast,1449.0,14.0,117.0,334.0,3,Urgent,0,10034.034,,,,True
+4,2,1,Northeast,2225.0,22.0,218.0,230.0,3,Urgent,0,10034.034,,,,True
+4,1,1,Northeast,1733.0,17.0,157.0,217.0,3,Urgent,0,10034.034,,,,True
+4,5,1,Northeast,1626.0,16.0,126.0,312.0,3,Urgent,0,10034.034,,,,True
+5,6,1,Northeast,1629.0,16.0,168.0,329.0,3,Urgent,1,10034.034,1.0,Home/Residence,120.0,True
+4,2,1,Northeast,1646.0,16.0,170.0,209.0,3,Urgent,0,10034.034,,,,True
+5,3,1,Northeast,1759.0,17.0,124.0,298.0,3,Urgent,1,10034.034,1.0,Home/Residence,0.0,True
+2,3,1,Northeast,514.0,5.0,120.0,191.0,-9,Blank,0,5468.368,,,,True
+2,2,1,Northeast,1533.0,15.0,91.0,221.0,3,Urgent,0,5468.368,,,,True
+3,1,1,Northeast,2300.0,23.0,143.0,231.0,3,Urgent,0,5468.368,,,,True
+2,3,1,Northeast,1544.0,15.0,158.0,208.0,3,Urgent,0,5468.368,,,,True
+3,1,1,Northeast,2158.0,21.0,99.0,243.0,3,Urgent,0,5468.368,,,,True
+3,1,1,Northeast,1752.0,17.0,287.0,592.0,3,Urgent,0,5468.368,,,,True
+3,1,1,Northeast,953.0,9.0,97.0,353.0,3,Urgent,1,5468.368,1.0,Home/Residence,0.0,True
+3,6,1,Northeast,1843.0,18.0,112.0,226.0,3,Urgent,0,5468.368,,,,True
+2,4,1,Northeast,551.0,5.0,100.0,328.0,3,Urgent,1,5468.368,1.0,Home/Residence,,True
+6,3,1,Northeast,2230.0,22.0,216.0,300.0,3,Urgent,0,24688.162,,,,True
+6,2,1,Northeast,2317.0,23.0,310.0,383.0,3,Urgent,0,24688.162,,,,True
+6,4,1,Northeast,36.0,0.0,243.0,352.0,3,Urgent,0,24688.162,,,,True
+3,5,1,Northeast,1857.0,18.0,93.0,361.0,3,Urgent,0,6146.7305,,,,True
+8,2,1,Northeast,1348.0,13.0,103.0,231.0,4,Semi-Urgent,0,6244.762,,,,True
+8,2,1,Northeast,1544.0,15.0,292.0,364.0,3,Urgent,0,6244.762,,,,True
+8,2,1,Northeast,2114.0,21.0,255.0,411.0,3,Urgent,0,6244.762,,,,True
+8,3,1,Northeast,1121.0,11.0,203.0,302.0,3,Urgent,0,6244.762,,,,True
+8,3,1,Northeast,1533.0,15.0,133.0,172.0,4,Semi-Urgent,0,6244.762,,,,True
+8,3,1,Northeast,1715.0,17.0,276.0,314.0,3,Urgent,0,6244.762,,,,True
+8,4,1,Northeast,1343.0,13.0,115.0,152.0,4,Semi-Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1114.0,11.0,132.0,239.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1651.0,16.0,94.0,226.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1911.0,19.0,206.0,310.0,4,Semi-Urgent,0,6244.762,,,,True
+9,6,1,Northeast,443.0,4.0,170.0,439.0,4,Semi-Urgent,0,6244.762,,,,True
+9,1,1,Northeast,1628.0,16.0,120.0,124.0,4,Semi-Urgent,0,6244.762,,,,True
+9,2,1,Northeast,1918.0,19.0,201.0,432.0,3,Urgent,0,6244.762,,,,True
+9,2,1,Northeast,2211.0,22.0,254.0,414.0,4,Semi-Urgent,0,6244.762,,,,True
+9,3,1,Northeast,1757.0,17.0,255.0,396.0,3,Urgent,0,6244.762,,,,True
+9,4,1,Northeast,1052.0,10.0,110.0,197.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,29.0,0.0,112.0,450.0,2,Emergent,0,6244.762,,,,True
+9,5,1,Northeast,1024.0,10.0,164.0,405.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1514.0,15.0,227.0,441.0,3,Urgent,0,6244.762,,,,True
+9,6,1,Northeast,1221.0,12.0,280.0,308.0,3,Urgent,0,6244.762,,,,True
+9,7,1,Northeast,1514.0,15.0,251.0,307.0,4,Semi-Urgent,0,6244.762,,,,True
+9,3,1,Northeast,1500.0,15.0,157.0,326.0,3,Urgent,0,6244.762,,,,True
+9,3,1,Northeast,1945.0,19.0,134.0,356.0,3,Urgent,0,6244.762,,,,True
+9,4,1,Northeast,1259.0,12.0,152.0,233.0,2,Emergent,0,6244.762,,,,True
+9,4,1,Northeast,1154.0,11.0,334.0,407.0,4,Semi-Urgent,0,6244.762,,,,True
+9,4,1,Northeast,1552.0,15.0,369.0,444.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,49.0,0.0,379.0,597.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1029.0,10.0,281.0,609.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,2241.0,22.0,439.0,818.0,3,Urgent,0,6244.762,,,,True
+9,6,1,Northeast,1309.0,13.0,212.0,257.0,4,Semi-Urgent,0,6244.762,,,,True
+9,6,1,Northeast,1802.0,18.0,185.0,320.0,3,Urgent,0,6244.762,,,,True
+9,6,1,Northeast,2134.0,21.0,635.0,780.0,3,Urgent,0,6244.762,,,,True
+9,7,1,Northeast,1112.0,11.0,216.0,394.0,3,Urgent,0,6244.762,,,,True
+9,2,1,Northeast,824.0,8.0,158.0,493.0,3,Urgent,0,6244.762,,,,True
+9,2,1,Northeast,1045.0,10.0,246.0,319.0,5,Nonurgent,0,6244.762,,,,True
+9,2,1,Northeast,2312.0,23.0,187.0,319.0,2,Emergent,0,6244.762,,,,True
+9,3,1,Northeast,1230.0,12.0,109.0,214.0,3,Urgent,0,6244.762,,,,True
+9,3,1,Northeast,1415.0,14.0,154.0,288.0,3,Urgent,0,6244.762,,,,True
+9,4,1,Northeast,228.0,2.0,128.0,191.0,4,Semi-Urgent,0,6244.762,,,,True
+9,4,1,Northeast,1140.0,11.0,317.0,346.0,4,Semi-Urgent,0,6244.762,,,,True
+9,4,1,Northeast,1545.0,15.0,301.0,616.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1003.0,10.0,293.0,392.0,3,Urgent,0,6244.762,,,,True
+9,5,1,Northeast,1443.0,14.0,589.0,767.0,3,Urgent,0,6244.762,,,,True
+9,6,1,Northeast,1436.0,14.0,94.0,267.0,3,Urgent,0,6244.762,,,,True
+9,6,1,Northeast,1825.0,18.0,107.0,209.0,4,Semi-Urgent,0,6244.762,,,,True
+9,7,1,Northeast,2047.0,20.0,96.0,388.0,4,Semi-Urgent,0,6244.762,,,,True
+3,3,1,Northeast,1352.0,13.0,104.0,329.0,3,Urgent,0,6760.3945,,,,True
+4,2,1,Northeast,1823.0,18.0,124.0,188.0,3,Urgent,0,6760.3945,,,,True
+2,5,1,Northeast,722.0,7.0,113.0,1988.0,-9,Blank,0,30867.104,,,,True
+2,4,1,Northeast,2357.0,23.0,764.0,,-9,Blank,0,30867.104,,,,True
+5,5,1,Northeast,2258.0,22.0,180.0,354.0,3,Urgent,0,6151.748,,,,True
+5,1,1,Northeast,501.0,5.0,125.0,225.0,4,Semi-Urgent,0,6151.748,,,,True
+5,3,1,Northeast,2003.0,20.0,250.0,269.0,4,Semi-Urgent,0,6151.748,,,,True
+5,5,1,Northeast,1445.0,14.0,207.0,1799.0,3,Urgent,1,6151.748,1.0,Home/Residence,286.0,True
+6,7,1,Northeast,2232.0,22.0,97.0,172.0,4,Semi-Urgent,0,6151.748,,,,True
+5,7,1,Northeast,1727.0,17.0,137.0,443.0,4,Semi-Urgent,0,6151.748,,,,True
+5,2,1,Northeast,1910.0,19.0,187.0,188.0,3,Urgent,0,6151.748,,,,True
+5,7,1,Northeast,1309.0,13.0,136.0,322.0,4,Semi-Urgent,0,6151.748,,,,True
+6,4,1,Northeast,113.0,1.0,152.0,303.0,3,Urgent,0,6151.748,,,,True
+5,2,1,Northeast,2156.0,21.0,293.0,486.0,3,Urgent,0,6151.748,,,,True
+5,7,1,Northeast,1132.0,11.0,215.0,240.0,3,Urgent,0,6151.748,,,,True
+5,3,1,Northeast,811.0,8.0,112.0,164.0,3,Urgent,0,6151.748,,,,True
+5,5,1,Northeast,348.0,3.0,205.0,342.0,3,Urgent,0,6151.748,,,,True
+5,7,1,Northeast,1154.0,11.0,104.0,181.0,3,Urgent,0,6151.748,,,,True
+6,4,1,Northeast,2051.0,20.0,100.0,301.0,3,Urgent,0,6151.748,,,,True
+5,3,1,Northeast,1750.0,17.0,161.0,398.0,4,Semi-Urgent,0,6151.748,,,,True
+5,2,1,Northeast,1001.0,10.0,229.0,309.0,4,Semi-Urgent,0,6151.748,,,,True
+5,6,1,Northeast,2025.0,20.0,223.0,344.0,4,Semi-Urgent,0,6151.748,,,,True
+5,1,1,Northeast,2005.0,20.0,157.0,210.0,4,Semi-Urgent,0,6151.748,,,,True
+5,3,1,Northeast,1410.0,14.0,198.0,325.0,2,Emergent,0,6151.748,,,,True
+5,1,1,Northeast,1637.0,16.0,117.0,156.0,3,Urgent,0,6151.748,,,,True
+5,6,1,Northeast,1632.0,16.0,199.0,1091.0,3,Urgent,0,6151.748,,,,True
+5,5,1,Northeast,1456.0,14.0,277.0,410.0,3,Urgent,0,6151.748,,,,True
+5,4,1,Northeast,133.0,1.0,215.0,230.0,2,Emergent,0,6151.748,,,,True
+5,3,1,Northeast,1854.0,18.0,301.0,324.0,3,Urgent,0,6151.748,,,,True
+6,4,1,Northeast,1252.0,12.0,393.0,493.0,3,Urgent,0,6151.748,,,,True
+5,7,1,Northeast,1135.0,11.0,221.0,386.0,3,Urgent,1,6151.748,1.0,Home/Residence,,True
+2,2,1,Northeast,1105.0,11.0,727.0,1010.0,0,No Triage Reported,0,1323.3508,,,,True
+2,6,1,Northeast,1739.0,17.0,94.0,1726.0,0,No Triage Reported,0,1323.3508,,,,True
+5,2,1,Northeast,1332.0,13.0,137.0,1608.0,4,Semi-Urgent,0,7341.4854,,,,True
+5,3,1,Northeast,1318.0,13.0,136.0,383.0,3,Urgent,0,7341.4854,,,,True
+5,5,1,Northeast,1802.0,18.0,182.0,506.0,3,Urgent,0,7341.4854,,,,True
+6,5,1,Northeast,918.0,9.0,131.0,272.0,3,Urgent,0,7341.4854,,,,True
+6,7,1,Northeast,2116.0,21.0,124.0,856.0,3,Urgent,0,7341.4854,,,,True
+3,4,1,Northeast,1515.0,15.0,168.0,276.0,3,Urgent,0,9129.5625,,,,True
+3,5,1,Northeast,1437.0,14.0,122.0,242.0,3,Urgent,0,9129.5625,,,,True
+3,7,1,Northeast,2028.0,20.0,105.0,313.0,3,Urgent,0,9129.5625,,,,True
+3,4,1,Northeast,1916.0,19.0,117.0,147.0,3,Urgent,0,9129.5625,,,,True
+4,1,1,Northeast,1447.0,14.0,144.0,377.0,3,Urgent,0,9129.5625,,,,True
+4,4,1,Northeast,2022.0,20.0,109.0,204.0,3,Urgent,0,9129.5625,,,,True
+3,6,1,Northeast,1010.0,10.0,104.0,202.0,3,Urgent,0,9129.5625,,,,True
+4,3,1,Northeast,1551.0,15.0,149.0,241.0,2,Emergent,1,9129.5625,1.0,Home/Residence,0.0,True
+3,4,1,Northeast,2007.0,20.0,100.0,256.0,3,Urgent,0,9129.5625,,,,True
+3,2,1,Northeast,2014.0,20.0,104.0,148.0,3,Urgent,0,9129.5625,,,,True
+4,1,1,Northeast,2149.0,21.0,172.0,336.0,3,Urgent,0,9129.5625,,,,True
+10,2,2,Midwest,311.0,3.0,725.0,1292.0,2,Emergent,1,10135.513,1.0,Home/Residence,0.0,True
+10,7,2,Midwest,716.0,7.0,722.0,949.0,2,Emergent,1,10135.513,1.0,Home/Residence,,True
+4,2,2,Midwest,1200.0,12.0,156.0,190.0,4,Semi-Urgent,0,7337.0986,,,,True
+7,2,2,Midwest,1635.0,16.0,103.0,253.0,-8,Unknown,0,3763.035,,,,True
+7,6,2,Midwest,931.0,9.0,94.0,182.0,-8,Unknown,1,3763.035,1.0,Home/Residence,0.0,True
+7,2,2,Midwest,253.0,2.0,161.0,359.0,-8,Unknown,1,3763.035,1.0,Home/Residence,0.0,True
+7,2,2,Midwest,1651.0,16.0,139.0,253.0,-8,Unknown,0,3763.035,,,,True
+7,4,2,Midwest,1320.0,13.0,134.0,181.0,-8,Unknown,1,3763.035,1.0,Home/Residence,47.0,True
+7,7,2,Midwest,1524.0,15.0,121.0,227.0,-8,Unknown,0,3763.035,,,,True
+7,4,2,Midwest,1236.0,12.0,112.0,171.0,-8,Unknown,0,3763.035,,,,True
+11,6,2,Midwest,157.0,1.0,1280.0,3715.0,0,No Triage Reported,1,8838.113,1.0,Home/Residence,2435.0,True
+11,4,2,Midwest,1854.0,18.0,98.0,243.0,0,No Triage Reported,0,8838.113,,,,True
+11,5,2,Midwest,1451.0,14.0,114.0,279.0,0,No Triage Reported,0,8838.113,,,,True
+9,3,2,Midwest,921.0,9.0,99.0,154.0,-8,Unknown,0,15617.562,,,,True
+9,6,2,Midwest,1303.0,13.0,262.0,267.0,-8,Unknown,0,15617.562,,,,True
+10,1,2,Midwest,1953.0,19.0,187.0,193.0,-8,Unknown,0,15617.562,,,,True
+10,4,2,Midwest,1818.0,18.0,98.0,152.0,-8,Unknown,0,15617.562,,,,True
+10,4,2,Midwest,1537.0,15.0,96.0,209.0,-8,Unknown,0,15617.562,,,,True
+10,2,2,Midwest,1749.0,17.0,194.0,216.0,-8,Unknown,0,15617.562,,,,True
+10,6,2,Midwest,435.0,4.0,117.0,158.0,-8,Unknown,0,15617.562,,,,True
+10,6,2,Midwest,1108.0,11.0,109.0,223.0,-8,Unknown,0,15617.562,,,,True
+10,7,2,Midwest,2011.0,20.0,129.0,189.0,-8,Unknown,0,15617.562,,,,True
+10,1,2,Midwest,1647.0,16.0,171.0,203.0,-8,Unknown,0,15617.562,,,,True
+10,4,2,Midwest,1252.0,12.0,127.0,133.0,-8,Unknown,0,15617.562,,,,True
+11,7,2,Midwest,2010.0,20.0,92.0,147.0,-8,Unknown,0,22825.797,,,,True
+7,3,2,Midwest,1751.0,17.0,139.0,354.0,2,Emergent,1,11369.752,1.0,Home/Residence,41.0,True
+7,4,2,Midwest,330.0,3.0,155.0,332.0,3,Urgent,0,11369.752,,,,True
+7,4,2,Midwest,1415.0,14.0,126.0,296.0,3,Urgent,0,11369.752,,,,True
+7,5,2,Midwest,1307.0,13.0,94.0,649.0,2,Emergent,1,11369.752,,,474.0,True
+7,5,2,Midwest,1808.0,18.0,215.0,382.0,3,Urgent,0,11369.752,,,,True
+7,6,2,Midwest,1226.0,12.0,125.0,465.0,2,Emergent,1,11369.752,1.0,Home/Residence,235.0,True
+7,6,2,Midwest,1719.0,17.0,115.0,231.0,2,Emergent,1,11369.752,1.0,Home/Residence,102.0,True
+7,2,2,Midwest,1331.0,13.0,111.0,237.0,3,Urgent,0,11369.752,,,,True
+7,2,2,Midwest,1804.0,18.0,184.0,245.0,3,Urgent,0,11369.752,,,,True
+7,3,2,Midwest,1314.0,13.0,102.0,354.0,3,Urgent,0,11369.752,,,,True
+7,4,2,Midwest,1529.0,15.0,267.0,339.0,3,Urgent,1,11369.752,1.0,Home/Residence,27.0,True
+7,4,2,Midwest,2117.0,21.0,180.0,210.0,4,Semi-Urgent,0,11369.752,,,,True
+7,6,2,Midwest,1422.0,14.0,105.0,322.0,3,Urgent,0,11369.752,,,,True
+7,6,2,Midwest,1920.0,19.0,143.0,234.0,3,Urgent,0,11369.752,,,,True
+7,2,2,Midwest,1016.0,10.0,170.0,225.0,3,Urgent,0,11369.752,,,,True
+7,2,2,Midwest,1443.0,14.0,260.0,295.0,4,Semi-Urgent,0,11369.752,,,,True
+7,2,2,Midwest,2121.0,21.0,92.0,451.0,3,Urgent,1,11369.752,1.0,Home/Residence,103.0,True
+7,3,2,Midwest,1320.0,13.0,207.0,297.0,3,Urgent,0,11369.752,,,,True
+7,3,2,Midwest,1429.0,14.0,105.0,389.0,2,Emergent,0,11369.752,,,,True
+7,4,2,Midwest,1109.0,11.0,152.0,567.0,3,Urgent,1,11369.752,1.0,Home/Residence,143.0,True
+7,5,2,Midwest,1226.0,12.0,95.0,319.0,3,Urgent,0,11369.752,,,,True
+7,5,2,Midwest,1826.0,18.0,107.0,252.0,2,Emergent,0,11369.752,,,,True
+7,5,2,Midwest,1507.0,15.0,141.0,293.0,3,Urgent,0,11369.752,,,,True
+7,1,2,Midwest,12.0,0.0,117.0,319.0,3,Urgent,0,11369.752,,,,True
+7,2,2,Midwest,2231.0,22.0,111.0,258.0,3,Urgent,0,11369.752,,,,True
+8,6,2,Midwest,1603.0,16.0,435.0,511.0,3,Urgent,0,14357.307,,,,True
+8,4,2,Midwest,1.0,0.0,134.0,330.0,3,Urgent,0,14357.307,,,,True
+8,5,2,Midwest,1712.0,17.0,291.0,622.0,2,Emergent,0,14357.307,,,,True
+8,6,2,Midwest,928.0,9.0,220.0,324.0,2,Emergent,1,14357.307,1.0,Home/Residence,0.0,True
+8,5,2,Midwest,2126.0,21.0,323.0,437.0,3,Urgent,1,14357.307,1.0,Home/Residence,0.0,True
+8,6,2,Midwest,2104.0,21.0,327.0,553.0,2,Emergent,0,14357.307,,,,True
+8,4,2,Midwest,2342.0,23.0,422.0,611.0,3,Urgent,0,14357.307,,,,True
+8,5,2,Midwest,1206.0,12.0,222.0,433.0,3,Urgent,1,14357.307,3.0,Transfer to Another Facility,0.0,True
+8,5,2,Midwest,1340.0,13.0,92.0,447.0,2,Emergent,0,14357.307,,,,True
+8,3,2,Midwest,1222.0,12.0,222.0,404.0,3,Urgent,1,14357.307,4.0,Other,,True
+8,7,2,Midwest,315.0,3.0,280.0,362.0,3,Urgent,0,14357.307,,,,True
+8,4,2,Midwest,1723.0,17.0,247.0,491.0,2,Emergent,0,14357.307,,,,True
+8,7,2,Midwest,2123.0,21.0,115.0,293.0,3,Urgent,0,14357.307,,,,True
+8,3,2,Midwest,1207.0,12.0,239.0,573.0,4,Semi-Urgent,0,14357.307,,,,True
+8,4,2,Midwest,1433.0,14.0,102.0,639.0,3,Urgent,1,14357.307,2.0,Nursing Home,0.0,True
+8,2,2,Midwest,333.0,3.0,331.0,479.0,3,Urgent,1,14357.307,1.0,Home/Residence,0.0,True
+8,6,2,Midwest,1344.0,13.0,485.0,748.0,4,Semi-Urgent,0,14357.307,,,,True
+8,7,2,Midwest,1312.0,13.0,112.0,230.0,3,Urgent,0,14357.307,,,,True
+8,2,2,Midwest,1511.0,15.0,166.0,299.0,3,Urgent,0,2914.5332,,,,True
+11,2,2,Midwest,1003.0,10.0,109.0,157.0,-8,Unknown,0,4679.112,,,,True
+11,6,2,Midwest,1155.0,11.0,253.0,335.0,-8,Unknown,0,4679.112,,,,True
+2,3,2,Midwest,1013.0,10.0,97.0,200.0,-8,Unknown,1,2894.2087,4.0,Other,,True
+9,2,2,Midwest,1118.0,11.0,124.0,251.0,5,Nonurgent,0,9603.375,,,,True
+9,2,2,Midwest,1539.0,15.0,430.0,473.0,5,Nonurgent,0,9603.375,,,,True
+9,3,2,Midwest,1444.0,14.0,373.0,,1,Immediate,1,9603.375,1.0,Home/Residence,,True
+9,4,2,Midwest,1234.0,12.0,319.0,343.0,4,Semi-Urgent,0,9603.375,,,,True
+9,5,2,Midwest,1708.0,17.0,112.0,267.0,3,Urgent,0,9603.375,,,,True
+9,5,2,Midwest,1548.0,15.0,159.0,429.0,4,Semi-Urgent,1,9603.375,1.0,Home/Residence,134.0,True
+9,6,2,Midwest,1557.0,15.0,175.0,218.0,4,Semi-Urgent,0,9603.375,,,,True
+10,2,2,Midwest,1433.0,14.0,92.0,237.0,3,Urgent,1,9603.375,1.0,Home/Residence,55.0,True
+10,3,2,Midwest,1434.0,14.0,148.0,201.0,1,Immediate,0,9603.375,,,,True
+10,4,2,Midwest,1224.0,12.0,114.0,329.0,3,Urgent,1,9603.375,3.0,Transfer to Another Facility,88.0,True
+10,4,2,Midwest,905.0,9.0,637.0,1772.0,3,Urgent,1,9603.375,3.0,Transfer to Another Facility,257.0,True
+10,6,2,Midwest,1222.0,12.0,225.0,352.0,4,Semi-Urgent,0,9603.375,,,,True
+10,1,2,Midwest,1420.0,14.0,155.0,245.0,3,Urgent,0,9603.375,,,,True
+10,1,2,Midwest,2031.0,20.0,217.0,359.0,3,Urgent,0,9603.375,,,,True
+10,2,2,Midwest,1220.0,12.0,222.0,820.0,3,Urgent,1,9603.375,1.0,Home/Residence,398.0,True
+10,2,2,Midwest,1740.0,17.0,248.0,1399.0,3,Urgent,1,9603.375,3.0,Transfer to Another Facility,1010.0,True
+10,3,2,Midwest,1611.0,16.0,176.0,246.0,2,Emergent,0,9603.375,,,,True
+10,3,2,Midwest,2352.0,23.0,124.0,151.0,3,Urgent,0,9603.375,,,,True
+10,5,2,Midwest,1127.0,11.0,741.0,982.0,2,Emergent,1,9603.375,3.0,Transfer to Another Facility,11.0,True
+10,6,2,Midwest,848.0,8.0,226.0,335.0,4,Semi-Urgent,0,9603.375,,,,True
+10,2,2,Midwest,1612.0,16.0,237.0,254.0,3,Urgent,0,9603.375,,,,True
+10,2,2,Midwest,1353.0,13.0,238.0,265.0,3,Urgent,0,9603.375,,,,True
+10,3,2,Midwest,2002.0,20.0,111.0,140.0,2,Emergent,0,9603.375,,,,True
+10,4,2,Midwest,1021.0,10.0,176.0,266.0,3,Urgent,0,9603.375,,,,True
+10,4,2,Midwest,1708.0,17.0,234.0,1536.0,3,Urgent,1,9603.375,3.0,Transfer to Another Facility,930.0,True
+10,5,2,Midwest,2021.0,20.0,156.0,733.0,3,Urgent,0,9603.375,,,,True
+10,5,2,Midwest,1215.0,12.0,741.0,2031.0,3,Urgent,1,9603.375,1.0,Home/Residence,1065.0,True
+10,6,2,Midwest,1438.0,14.0,91.0,412.0,2,Emergent,1,9603.375,1.0,Home/Residence,36.0,True
+10,7,2,Midwest,139.0,1.0,202.0,304.0,3,Urgent,0,9603.375,,,,True
+8,5,2,Midwest,1029.0,10.0,133.0,374.0,-8,Unknown,0,31518.205,,,,True
+8,7,2,Midwest,2154.0,21.0,136.0,154.0,-8,Unknown,0,31518.205,,,,True
+8,5,2,Midwest,1502.0,15.0,172.0,368.0,-8,Unknown,0,31518.205,,,,True
+8,4,2,Midwest,1536.0,15.0,433.0,2933.0,-8,Unknown,0,31518.205,,,,True
+10,3,2,Midwest,1905.0,19.0,761.0,1186.0,3,Urgent,1,13299.561,1.0,Home/Residence,0.0,True
+6,6,2,Midwest,1510.0,15.0,103.0,189.0,3,Urgent,0,8352.739,,,,True
+6,5,2,Midwest,849.0,8.0,132.0,298.0,2,Emergent,1,8352.739,1.0,Home/Residence,47.0,True
+6,6,2,Midwest,1637.0,16.0,115.0,357.0,3,Urgent,1,8352.739,1.0,Home/Residence,37.0,True
+6,7,2,Midwest,137.0,1.0,97.0,143.0,2,Emergent,1,8352.739,1.0,Home/Residence,36.0,True
+6,3,2,Midwest,2000.0,20.0,141.0,374.0,3,Urgent,0,8352.739,,,,True
+6,6,2,Midwest,1402.0,14.0,109.0,311.0,3,Urgent,0,8352.739,,,,True
+6,6,2,Midwest,2040.0,20.0,188.0,370.0,3,Urgent,0,8352.739,,,,True
+7,7,2,Midwest,2016.0,20.0,108.0,269.0,3,Urgent,0,8352.739,,,,True
+12,4,2,Midwest,2049.0,20.0,351.0,386.0,0,No Triage Reported,0,4363.768,,,,True
+12,2,2,Midwest,1852.0,18.0,329.0,628.0,0,No Triage Reported,1,4363.768,1.0,Home/Residence,,True
+12,4,2,Midwest,1515.0,15.0,150.0,645.0,0,No Triage Reported,1,4363.768,1.0,Home/Residence,0.0,True
+12,7,2,Midwest,32.0,0.0,109.0,221.0,0,No Triage Reported,1,4363.768,1.0,Home/Residence,,True
+12,4,2,Midwest,1645.0,16.0,198.0,299.0,0,No Triage Reported,0,4363.768,,,,True
+12,4,2,Midwest,1450.0,14.0,118.0,548.0,0,No Triage Reported,1,4363.768,1.0,Home/Residence,0.0,True
+12,1,2,Midwest,1918.0,19.0,411.0,748.0,0,No Triage Reported,0,4363.768,,,,True
+12,4,2,Midwest,1414.0,14.0,1066.0,1120.0,0,No Triage Reported,0,4363.768,,,,True
+12,2,2,Midwest,2121.0,21.0,187.0,1022.0,0,No Triage Reported,0,4363.768,,,,True
+12,4,2,Midwest,1654.0,16.0,203.0,679.0,0,No Triage Reported,0,4363.768,,,,True
+12,1,2,Midwest,1130.0,11.0,106.0,122.0,0,No Triage Reported,0,4363.768,,,,True
+12,3,2,Midwest,1559.0,15.0,217.0,382.0,0,No Triage Reported,1,4363.768,1.0,Home/Residence,0.0,True
+12,1,2,Midwest,1230.0,12.0,94.0,249.0,0,No Triage Reported,1,4363.768,1.0,Home/Residence,0.0,True
+12,1,2,Midwest,1815.0,18.0,93.0,171.0,-9,Blank,0,2222.4045,,,,True
+12,6,2,Midwest,1045.0,10.0,183.0,378.0,0,No Triage Reported,0,2222.4045,,,,True
+12,2,2,Midwest,1351.0,13.0,328.0,339.0,0,No Triage Reported,0,2222.4045,,,,True
+12,2,2,Midwest,2055.0,20.0,99.0,172.0,0,No Triage Reported,0,2222.4045,,,,True
+12,4,2,Midwest,1645.0,16.0,198.0,299.0,0,No Triage Reported,0,2222.4045,,,,True
+12,1,2,Midwest,1758.0,17.0,261.0,3170.0,0,No Triage Reported,0,2222.4045,,,,True
+12,4,2,Midwest,1837.0,18.0,117.0,1064.0,0,No Triage Reported,0,2222.4045,,,,True
+12,2,2,Midwest,1857.0,18.0,180.0,852.0,0,No Triage Reported,0,2222.4045,,,,True
+8,2,2,Midwest,1415.0,14.0,427.0,515.0,2,Emergent,0,7456.888,,,,True
+5,1,2,Midwest,743.0,7.0,275.0,462.0,3,Urgent,0,1279.1206,,,,True
+9,5,2,Midwest,1106.0,11.0,115.0,149.0,3,Urgent,0,13490.485,,,,True
+10,7,2,Midwest,1114.0,11.0,275.0,448.0,-8,Unknown,0,13490.485,,,,True
+10,2,2,Midwest,2211.0,22.0,368.0,649.0,4,Semi-Urgent,0,13490.485,,,,True
+9,2,2,Midwest,1110.0,11.0,115.0,187.0,3,Urgent,0,13490.485,,,,True
+9,2,2,Midwest,1939.0,19.0,91.0,329.0,-8,Unknown,0,13490.485,,,,True
+10,3,2,Midwest,517.0,5.0,760.0,927.0,-8,Unknown,0,13490.485,,,,True
+10,4,2,Midwest,2040.0,20.0,260.0,279.0,-8,Unknown,0,13490.485,,,,True
+10,3,2,Midwest,1438.0,14.0,214.0,275.0,-8,Unknown,0,13490.485,,,,True
+11,4,2,Midwest,1417.0,14.0,102.0,492.0,-8,Unknown,1,3767.5679,2.0,Nursing Home,98.0,True
+11,4,2,Midwest,911.0,9.0,212.0,248.0,-8,Unknown,0,3767.5679,,,,True
+10,2,2,Midwest,1518.0,15.0,231.0,1178.0,-8,Unknown,1,3767.5679,1.0,Home/Residence,924.0,True
+10,5,2,Midwest,1609.0,16.0,96.0,275.0,-8,Unknown,0,3767.5679,,,,True
+11,3,2,Midwest,1415.0,14.0,93.0,281.0,-8,Unknown,0,3767.5679,,,,True
+11,5,2,Midwest,1833.0,18.0,214.0,214.0,-8,Unknown,1,3767.5679,2.0,Nursing Home,,True
+11,3,2,Midwest,1336.0,13.0,100.0,101.0,0,No Triage Reported,0,3767.5679,,,,True
+11,1,2,Midwest,946.0,9.0,124.0,294.0,-8,Unknown,1,3767.5679,1.0,Home/Residence,,True
+11,6,2,Midwest,2019.0,20.0,235.0,323.0,-8,Unknown,0,3767.5679,,,,True
+11,3,2,Midwest,1156.0,11.0,135.0,154.0,-8,Unknown,0,3767.5679,,,,True
+11,5,2,Midwest,906.0,9.0,141.0,184.0,-8,Unknown,0,3767.5679,,,,True
+11,5,2,Midwest,1721.0,17.0,121.0,239.0,-8,Unknown,0,3767.5679,,,,True
+11,6,2,Midwest,2051.0,20.0,105.0,603.0,-8,Unknown,1,3767.5679,1.0,Home/Residence,142.0,True
+7,3,2,Midwest,1123.0,11.0,132.0,189.0,3,Urgent,0,1027.2814,,,,True
+7,7,2,Midwest,1655.0,16.0,96.0,119.0,5,Nonurgent,0,1027.2814,,,,True
+11,4,2,Midwest,1604.0,16.0,95.0,154.0,3,Urgent,0,3144.617,,,,True
+12,5,2,Midwest,616.0,6.0,120.0,444.0,3,Urgent,0,3144.617,,,,True
+12,5,2,Midwest,2129.0,21.0,114.0,216.0,4,Semi-Urgent,0,3144.617,,,,True
+12,7,2,Midwest,2025.0,20.0,100.0,178.0,4,Semi-Urgent,0,3144.617,,,,True
+12,1,2,Midwest,802.0,8.0,110.0,182.0,4,Semi-Urgent,0,3144.617,,,,True
+12,4,2,Midwest,248.0,2.0,124.0,199.0,4,Semi-Urgent,0,3144.617,,,,True
+12,4,2,Midwest,1440.0,14.0,101.0,257.0,3,Urgent,0,3144.617,,,,True
+12,6,2,Midwest,1437.0,14.0,120.0,333.0,4,Semi-Urgent,0,3144.617,,,,True
+12,1,2,Midwest,124.0,1.0,173.0,325.0,3,Urgent,0,3144.617,,,,True
+1,2,2,Midwest,2055.0,20.0,123.0,269.0,3,Urgent,0,5668.327,,,,True
+2,2,2,Midwest,1432.0,14.0,96.0,155.0,3,Urgent,0,5668.327,,,,True
+2,7,2,Midwest,1013.0,10.0,92.0,104.0,4,Semi-Urgent,0,3755.2803,,,,True
+3,4,2,Midwest,2008.0,20.0,98.0,134.0,3,Urgent,0,3755.2803,,,,True
+10,7,2,Midwest,1816.0,18.0,94.0,159.0,-8,Unknown,0,10329.268,,,,True
+5,1,2,Midwest,1133.0,11.0,98.0,285.0,3,Urgent,0,11739.357,,,,True
+5,2,2,Midwest,2049.0,20.0,224.0,1140.0,2,Emergent,0,11739.357,,,,True
+5,6,2,Midwest,1258.0,12.0,115.0,5722.0,4,Semi-Urgent,1,9150.829,1.0,Home/Residence,,True
+1,3,2,Midwest,134.0,1.0,131.0,500.0,-8,Unknown,0,2914.6736,,,,True
+1,3,2,Midwest,24.0,0.0,745.0,968.0,-8,Unknown,0,2914.6736,,,,True
+9,6,2,Midwest,1336.0,13.0,220.0,290.0,-8,Unknown,0,5645.5386,,,,True
+9,4,2,Midwest,2340.0,23.0,236.0,266.0,-8,Unknown,0,5645.5386,,,,True
+9,7,2,Midwest,623.0,6.0,172.0,436.0,-8,Unknown,0,5645.5386,,,,True
+9,7,2,Midwest,1131.0,11.0,255.0,589.0,-8,Unknown,0,5645.5386,,,,True
+8,4,2,Midwest,1525.0,15.0,203.0,210.0,-8,Unknown,1,5645.5386,1.0,Home/Residence,,True
+9,3,2,Midwest,1204.0,12.0,267.0,530.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,1314.0,13.0,412.0,661.0,-8,Unknown,0,5645.5386,,,,True
+9,2,2,Midwest,1825.0,18.0,225.0,1665.0,-8,Unknown,0,5645.5386,,,,True
+9,1,2,Midwest,840.0,8.0,206.0,554.0,-8,Unknown,0,5645.5386,,,,True
+9,6,2,Midwest,2133.0,21.0,429.0,643.0,-8,Unknown,0,5645.5386,,,,True
+9,2,2,Midwest,1405.0,14.0,463.0,496.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,1707.0,17.0,288.0,1144.0,-8,Unknown,0,5645.5386,,,,True
+9,5,2,Midwest,1803.0,18.0,114.0,211.0,-8,Unknown,0,5645.5386,,,,True
+9,7,2,Midwest,1855.0,18.0,291.0,451.0,-8,Unknown,0,5645.5386,,,,True
+9,5,2,Midwest,1301.0,13.0,130.0,261.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,1057.0,10.0,187.0,307.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,2103.0,21.0,113.0,657.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,1435.0,14.0,142.0,205.0,-8,Unknown,0,5645.5386,,,,True
+9,4,2,Midwest,1719.0,17.0,228.0,369.0,-8,Unknown,0,5645.5386,,,,True
+9,5,2,Midwest,2114.0,21.0,202.0,235.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,1322.0,13.0,197.0,339.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,854.0,8.0,148.0,429.0,-8,Unknown,0,5645.5386,,,,True
+9,3,2,Midwest,539.0,5.0,156.0,413.0,-8,Unknown,0,5645.5386,,,,True
+9,7,2,Midwest,529.0,5.0,176.0,803.0,-8,Unknown,0,5645.5386,,,,True
+9,2,2,Midwest,1024.0,10.0,359.0,386.0,-8,Unknown,0,5645.5386,,,,True
+9,1,2,Midwest,1321.0,13.0,149.0,531.0,-8,Unknown,0,5645.5386,,,,True
+9,4,2,Midwest,1624.0,16.0,215.0,428.0,-8,Unknown,1,5645.5386,1.0,Home/Residence,149.0,True
+8,2,2,Midwest,1825.0,18.0,281.0,460.0,-8,Unknown,0,5645.5386,,,,True
+9,6,2,Midwest,2023.0,20.0,196.0,254.0,-8,Unknown,0,5645.5386,,,,True
+9,6,2,Midwest,1308.0,13.0,330.0,1230.0,-8,Unknown,1,5645.5386,1.0,Home/Residence,900.0,True
+9,2,2,Midwest,934.0,9.0,433.0,694.0,-8,Unknown,0,5645.5386,,,,True
+9,4,2,Midwest,1028.0,10.0,99.0,586.0,-8,Unknown,0,5645.5386,,,,True
+9,7,2,Midwest,2028.0,20.0,145.0,246.0,-8,Unknown,0,5645.5386,,,,True
+8,4,2,Midwest,1129.0,11.0,217.0,446.0,-8,Unknown,1,5645.5386,1.0,Home/Residence,202.0,True
+2,1,2,Midwest,145.0,1.0,120.0,132.0,3,Urgent,0,5962.806,,,,True
+2,4,2,Midwest,2321.0,23.0,315.0,369.0,4,Semi-Urgent,0,5962.806,,,,True
+2,6,2,Midwest,1920.0,19.0,93.0,219.0,4,Semi-Urgent,0,5962.806,,,,True
+2,4,2,Midwest,1429.0,14.0,125.0,338.0,3,Urgent,0,5962.806,,,,True
+1,2,2,Midwest,1721.0,17.0,214.0,1781.0,3,Urgent,1,5962.806,1.0,Home/Residence,1440.0,True
+1,1,2,Midwest,2022.0,20.0,191.0,220.0,4,Semi-Urgent,0,5962.806,,,,True
+1,1,2,Midwest,1709.0,17.0,114.0,124.0,4,Semi-Urgent,0,5962.806,,,,True
+1,7,2,Midwest,17.0,0.0,721.0,788.0,3,Urgent,1,5962.806,1.0,Home/Residence,619.0,True
+1,5,2,Midwest,1512.0,15.0,93.0,233.0,3,Urgent,0,5962.806,,,,True
+1,3,2,Midwest,1728.0,17.0,186.0,555.0,3,Urgent,0,5962.806,,,,True
+1,6,2,Midwest,2113.0,21.0,120.0,244.0,2,Emergent,0,5962.806,,,,True
+1,5,2,Midwest,2110.0,21.0,126.0,402.0,4,Semi-Urgent,0,5962.806,,,,True
+1,4,2,Midwest,1936.0,19.0,97.0,177.0,3,Urgent,0,5962.806,,,,True
+1,2,2,Midwest,1409.0,14.0,98.0,138.0,4,Semi-Urgent,0,5370.2437,,,,True
+1,4,2,Midwest,1524.0,15.0,99.0,109.0,2,Emergent,0,5370.2437,,,,True
+2,2,2,Midwest,1743.0,17.0,95.0,1271.0,2,Emergent,0,5370.2437,,,,True
+2,3,2,Midwest,1006.0,10.0,130.0,137.0,2,Emergent,0,5370.2437,,,,True
+6,2,2,Midwest,702.0,7.0,107.0,427.0,3,Urgent,0,6523.8247,,,,True
+6,2,2,Midwest,1936.0,19.0,122.0,169.0,-8,Unknown,0,6523.8247,,,,True
+6,3,2,Midwest,1443.0,14.0,93.0,360.0,-8,Unknown,0,6523.8247,,,,True
+6,3,2,Midwest,2202.0,22.0,152.0,255.0,3,Urgent,0,6523.8247,,,,True
+6,4,2,Midwest,1435.0,14.0,176.0,253.0,3,Urgent,0,6523.8247,,,,True
+6,4,2,Midwest,1450.0,14.0,136.0,238.0,2,Emergent,0,6523.8247,,,,True
+6,4,2,Midwest,1122.0,11.0,120.0,167.0,4,Semi-Urgent,0,6523.8247,,,,True
+6,4,2,Midwest,2327.0,23.0,743.0,743.0,3,Urgent,1,2832.764,1.0,Home/Residence,0.0,True
+8,3,2,Midwest,731.0,7.0,181.0,184.0,4,Semi-Urgent,0,2560.8652,,,,True
+9,2,2,Midwest,1251.0,12.0,641.0,747.0,3,Urgent,0,1745.5071,,,,True
+7,3,2,Midwest,1202.0,12.0,103.0,230.0,4,Semi-Urgent,0,4429.5234,,,,True
+7,5,2,Midwest,1923.0,19.0,363.0,531.0,2,Emergent,1,4429.5234,1.0,Home/Residence,0.0,True
+7,6,2,Midwest,1409.0,14.0,186.0,417.0,3,Urgent,1,4429.5234,1.0,Home/Residence,0.0,True
+7,2,2,Midwest,1928.0,19.0,157.0,332.0,2,Emergent,0,4429.5234,,,,True
+7,3,2,Midwest,932.0,9.0,131.0,326.0,2,Emergent,0,4429.5234,,,,True
+7,4,2,Midwest,1856.0,18.0,145.0,263.0,4,Semi-Urgent,0,4429.5234,,,,True
+7,7,2,Midwest,1150.0,11.0,218.0,343.0,3,Urgent,0,4429.5234,,,,True
+7,3,2,Midwest,2122.0,21.0,323.0,590.0,3,Urgent,1,4429.5234,2.0,Nursing Home,0.0,True
+7,6,2,Midwest,1059.0,10.0,112.0,382.0,2,Emergent,0,4429.5234,,,,True
+7,2,2,Midwest,1333.0,13.0,282.0,307.0,3,Urgent,0,4429.5234,,,,True
+7,5,2,Midwest,1411.0,14.0,177.0,312.0,4,Semi-Urgent,0,4429.5234,,,,True
+7,1,2,Midwest,1551.0,15.0,164.0,440.0,2,Emergent,1,4429.5234,1.0,Home/Residence,,True
+7,4,2,Midwest,1620.0,16.0,353.0,540.0,3,Urgent,1,4429.5234,1.0,Home/Residence,0.0,True
+7,6,2,Midwest,1700.0,17.0,170.0,188.0,2,Emergent,0,4429.5234,,,,True
+7,3,2,Midwest,1015.0,10.0,95.0,305.0,2,Emergent,0,4429.5234,,,,True
+7,1,2,Midwest,1613.0,16.0,109.0,153.0,2,Emergent,1,4429.5234,1.0,Home/Residence,,True
+7,5,2,Midwest,2026.0,20.0,110.0,877.0,3,Urgent,0,4429.5234,,,,True
+7,7,2,Midwest,1235.0,12.0,255.0,396.0,3,Urgent,0,4429.5234,,,,True
+7,3,2,Midwest,1439.0,14.0,374.0,511.0,2,Emergent,1,4429.5234,1.0,Home/Residence,,True
+7,5,2,Midwest,2031.0,20.0,115.0,291.0,2,Emergent,0,4429.5234,,,,True
+7,4,2,Midwest,921.0,9.0,246.0,471.0,3,Urgent,0,4429.5234,,,,True
+7,5,2,Midwest,418.0,4.0,247.0,435.0,3,Urgent,1,4429.5234,1.0,Home/Residence,0.0,True
+7,2,2,Midwest,441.0,4.0,249.0,341.0,2,Emergent,0,4429.5234,,,,True
+7,4,2,Midwest,1227.0,12.0,253.0,267.0,4,Semi-Urgent,0,4429.5234,,,,True
+7,2,2,Midwest,1222.0,12.0,482.0,1516.0,3,Urgent,0,4429.5234,,,,True
+7,1,2,Midwest,556.0,5.0,133.0,261.0,3,Urgent,1,5585.35,3.0,Transfer to Another Facility,,True
+4,5,2,Midwest,1608.0,16.0,97.0,107.0,4,Semi-Urgent,0,9744.862,,,,True
+4,7,2,Midwest,1354.0,13.0,98.0,243.0,4,Semi-Urgent,0,9744.862,,,,True
+5,5,2,Midwest,1735.0,17.0,98.0,281.0,3,Urgent,0,9744.862,,,,True
+9,3,2,Midwest,1034.0,10.0,196.0,240.0,5,Nonurgent,0,9718.362,,,,True
+9,4,2,Midwest,2221.0,22.0,193.0,990.0,-8,Unknown,0,9718.362,,,,True
+9,5,2,Midwest,1052.0,10.0,93.0,383.0,2,Emergent,1,9718.362,1.0,Home/Residence,0.0,True
+9,5,2,Midwest,1.0,0.0,91.0,441.0,2,Emergent,0,9718.362,,,,True
+10,7,2,Midwest,240.0,2.0,260.0,537.0,3,Urgent,1,9718.362,1.0,Home/Residence,0.0,True
+10,1,2,Midwest,2328.0,23.0,344.0,347.0,3,Urgent,0,9718.362,,,,True
+10,1,2,Midwest,1935.0,19.0,229.0,414.0,3,Urgent,0,9718.362,,,,True
+10,1,2,Midwest,2033.0,20.0,185.0,187.0,3,Urgent,0,9718.362,,,,True
+10,2,2,Midwest,1009.0,10.0,134.0,201.0,4,Semi-Urgent,0,9718.362,,,,True
+10,2,2,Midwest,1347.0,13.0,163.0,217.0,4,Semi-Urgent,0,9718.362,,,,True
+10,2,2,Midwest,1633.0,16.0,215.0,287.0,3,Urgent,0,9718.362,,,,True
+10,3,2,Midwest,2149.0,21.0,110.0,240.0,4,Semi-Urgent,0,9718.362,,,,True
+10,3,2,Midwest,447.0,4.0,220.0,331.0,5,Nonurgent,0,9718.362,,,,True
+10,3,2,Midwest,2002.0,20.0,178.0,209.0,4,Semi-Urgent,0,9718.362,,,,True
+10,4,2,Midwest,1702.0,17.0,165.0,355.0,4,Semi-Urgent,0,9718.362,,,,True
+10,5,2,Midwest,1831.0,18.0,110.0,115.0,3,Urgent,0,9718.362,,,,True
+10,5,2,Midwest,1347.0,13.0,131.0,172.0,4,Semi-Urgent,0,9718.362,,,,True
+10,5,2,Midwest,2119.0,21.0,108.0,323.0,2,Emergent,1,9718.362,1.0,Home/Residence,0.0,True
+10,6,2,Midwest,2159.0,21.0,113.0,261.0,3,Urgent,1,9718.362,1.0,Home/Residence,0.0,True
+10,6,2,Midwest,454.0,4.0,104.0,531.0,-8,Unknown,0,9718.362,,,,True
+10,6,2,Midwest,1531.0,15.0,93.0,344.0,3,Urgent,0,9718.362,,,,True
+10,7,2,Midwest,2351.0,23.0,598.0,816.0,3,Urgent,0,9718.362,,,,True
+10,1,2,Midwest,2009.0,20.0,131.0,225.0,4,Semi-Urgent,0,9718.362,,,,True
+10,2,2,Midwest,44.0,0.0,533.0,758.0,3,Urgent,0,9718.362,,,,True
+10,2,2,Midwest,618.0,6.0,213.0,271.0,4,Semi-Urgent,0,9718.362,,,,True
+10,2,2,Midwest,1406.0,14.0,155.0,212.0,4,Semi-Urgent,0,9718.362,,,,True
+10,4,2,Midwest,540.0,5.0,144.0,672.0,-9,Blank,1,9718.362,1.0,Home/Residence,0.0,True
+10,4,2,Midwest,1624.0,16.0,171.0,332.0,3,Urgent,0,9718.362,,,,True
+10,4,2,Midwest,1532.0,15.0,113.0,324.0,3,Urgent,0,9718.362,,,,True
+10,5,2,Midwest,1726.0,17.0,92.0,207.0,2,Emergent,1,9718.362,1.0,Home/Residence,0.0,True
+10,5,2,Midwest,1823.0,18.0,171.0,431.0,3,Urgent,0,9718.362,,,,True
+10,6,2,Midwest,1815.0,18.0,98.0,330.0,2,Emergent,1,9718.362,3.0,Transfer to Another Facility,0.0,True
+10,6,2,Midwest,2143.0,21.0,186.0,312.0,3,Urgent,1,9718.362,1.0,Home/Residence,0.0,True
+10,1,2,Midwest,1605.0,16.0,220.0,222.0,3,Urgent,0,9718.362,,,,True
+10,1,2,Midwest,1744.0,17.0,103.0,255.0,3,Urgent,0,9718.362,,,,True
+10,2,2,Midwest,2029.0,20.0,170.0,176.0,5,Nonurgent,0,9718.362,,,,True
+10,2,2,Midwest,1733.0,17.0,167.0,280.0,3,Urgent,0,9718.362,,,,True
+10,2,2,Midwest,1942.0,19.0,136.0,712.0,4,Semi-Urgent,1,9718.362,1.0,Home/Residence,0.0,True
+10,4,2,Midwest,404.0,4.0,387.0,1879.0,3,Urgent,0,9718.362,,,,True
+10,5,2,Midwest,1816.0,18.0,283.0,288.0,4,Semi-Urgent,0,9718.362,,,,True
+10,5,2,Midwest,1851.0,18.0,105.0,161.0,4,Semi-Urgent,0,9718.362,,,,True
+10,1,2,Midwest,1801.0,18.0,111.0,209.0,5,Nonurgent,0,9718.362,,,,True
+10,1,2,Midwest,1903.0,19.0,279.0,332.0,3,Urgent,0,9718.362,,,,True
+10,6,2,Midwest,1323.0,13.0,253.0,487.0,4,Semi-Urgent,0,9718.362,,,,True
+10,7,2,Midwest,1126.0,11.0,97.0,161.0,3,Urgent,0,9718.362,,,,True
+10,1,2,Midwest,139.0,1.0,99.0,396.0,3,Urgent,0,9718.362,,,,True
+10,1,2,Midwest,1834.0,18.0,110.0,235.0,4,Semi-Urgent,0,9718.362,,,,True
+10,1,2,Midwest,2105.0,21.0,127.0,1069.0,3,Urgent,1,9718.362,1.0,Home/Residence,0.0,True
+10,1,2,Midwest,1420.0,14.0,215.0,223.0,4,Semi-Urgent,0,9718.362,,,,True
+12,1,2,Midwest,1821.0,18.0,93.0,899.0,-8,Unknown,0,3075.4075,,,,True
+12,1,2,Midwest,1659.0,16.0,120.0,246.0,-8,Unknown,0,3075.4075,,,,True
+12,2,2,Midwest,213.0,2.0,131.0,1307.0,-8,Unknown,0,3075.4075,,,,True
+12,2,2,Midwest,1445.0,14.0,309.0,1919.0,-8,Unknown,0,3075.4075,,,,True
+12,6,2,Midwest,1132.0,11.0,101.0,284.0,-8,Unknown,0,27385.203,,,,True
+11,2,2,Midwest,1805.0,18.0,407.0,827.0,-8,Unknown,0,27385.203,,,,True
+12,7,2,Midwest,1745.0,17.0,503.0,736.0,-8,Unknown,0,27385.203,,,,True
+12,1,2,Midwest,1421.0,14.0,94.0,223.0,-8,Unknown,0,27385.203,,,,True
+11,4,2,Midwest,1358.0,13.0,120.0,232.0,-8,Unknown,0,27385.203,,,,True
+11,5,2,Midwest,721.0,7.0,109.0,359.0,-8,Unknown,0,27385.203,,,,True
+12,3,2,Midwest,1303.0,13.0,112.0,474.0,-8,Unknown,0,27385.203,,,,True
+12,7,2,Midwest,355.0,3.0,120.0,336.0,-8,Unknown,0,27385.203,,,,True
+11,7,2,Midwest,129.0,1.0,102.0,293.0,-8,Unknown,0,27385.203,,,,True
+12,6,2,Midwest,1834.0,18.0,169.0,1495.0,-8,Unknown,0,27385.203,,,,True
+12,5,2,Midwest,1746.0,17.0,95.0,478.0,-8,Unknown,0,27385.203,,,,True
+11,1,2,Midwest,1731.0,17.0,143.0,288.0,-8,Unknown,0,27385.203,,,,True
+12,3,2,Midwest,1944.0,19.0,97.0,217.0,-8,Unknown,0,27385.203,,,,True
+11,7,2,Midwest,1347.0,13.0,113.0,176.0,-8,Unknown,0,27385.203,,,,True
+11,4,2,Midwest,1018.0,10.0,234.0,427.0,-8,Unknown,0,27385.203,,,,True
+11,2,2,Midwest,1326.0,13.0,91.0,355.0,-8,Unknown,0,27385.203,,,,True
+12,5,2,Midwest,1215.0,12.0,149.0,328.0,-8,Unknown,0,27385.203,,,,True
+3,2,2,Midwest,1548.0,15.0,131.0,269.0,-8,Unknown,0,3645.5571,,,,True
+3,3,2,Midwest,1503.0,15.0,150.0,1703.0,-8,Unknown,1,10482.361,1.0,Home/Residence,1553.0,True
+3,2,2,Midwest,1457.0,14.0,91.0,,-8,Unknown,1,10482.361,3.0,Transfer to Another Facility,,True
+4,2,2,Midwest,2339.0,23.0,157.0,176.0,3,Urgent,0,11636.207,,,,True
+4,3,2,Midwest,1055.0,10.0,512.0,1740.0,2,Emergent,0,11636.207,,,,True
+4,6,2,Midwest,650.0,6.0,388.0,483.0,3,Urgent,1,11636.207,1.0,Home/Residence,,True
+4,7,2,Midwest,702.0,7.0,91.0,187.0,3,Urgent,0,11636.207,,,,True
+5,1,2,Midwest,2224.0,22.0,128.0,728.0,2,Emergent,0,11636.207,,,,True
+5,4,2,Midwest,1717.0,17.0,127.0,269.0,3,Urgent,0,11636.207,,,,True
+8,2,3,South,412.0,4.0,110.0,213.0,4,Semi-Urgent,0,9787.139,,,,True
+9,6,3,South,711.0,7.0,166.0,239.0,0,No Triage Reported,0,9787.139,,,,True
+3,6,3,South,2255.0,22.0,98.0,144.0,3,Urgent,0,7632.4956,,,,True
+3,2,3,South,1619.0,16.0,111.0,135.0,4,Semi-Urgent,0,7632.4956,,,,True
+3,2,3,South,1240.0,12.0,130.0,330.0,3,Urgent,0,7632.4956,,,,True
+3,2,3,South,1145.0,11.0,103.0,260.0,3,Urgent,0,7632.4956,,,,True
+3,2,3,South,2218.0,22.0,137.0,287.0,3,Urgent,0,7632.4956,,,,True
+2,3,3,South,2151.0,21.0,131.0,302.0,3,Urgent,0,7632.4956,,,,True
+2,4,3,South,2026.0,20.0,96.0,202.0,3,Urgent,0,7632.4956,,,,True
+8,5,3,South,946.0,9.0,215.0,441.0,4,Semi-Urgent,0,39582.7,,,,True
+8,5,3,South,1907.0,19.0,138.0,1084.0,4,Semi-Urgent,0,39582.7,,,,True
+8,6,3,South,2249.0,22.0,264.0,336.0,3,Urgent,0,39582.7,,,,True
+4,6,3,South,1640.0,16.0,115.0,3914.0,-8,Unknown,1,5981.8833,1.0,Home/Residence,0.0,True
+4,7,3,South,718.0,7.0,103.0,442.0,3,Urgent,0,5981.8833,,,,True
+4,1,3,South,222.0,2.0,136.0,514.0,3,Urgent,0,5981.8833,,,,True
+5,1,3,South,34.0,0.0,91.0,1141.0,3,Urgent,0,5981.8833,,,,True
+5,2,3,South,343.0,3.0,277.0,492.0,4,Semi-Urgent,0,5981.8833,,,,True
+5,3,3,South,339.0,3.0,108.0,1860.0,-8,Unknown,1,5981.8833,1.0,Home/Residence,0.0,True
+5,6,3,South,401.0,4.0,295.0,872.0,4,Semi-Urgent,0,5981.8833,,,,True
+4,7,3,South,2356.0,23.0,118.0,218.0,3,Urgent,0,2519.4082,,,,True
+4,4,3,South,931.0,9.0,91.0,546.0,3,Urgent,0,2519.4082,,,,True
+4,7,3,South,2200.0,22.0,113.0,312.0,4,Semi-Urgent,0,2519.4082,,,,True
+4,2,3,South,1916.0,19.0,219.0,408.0,4,Semi-Urgent,0,2519.4082,,,,True
+4,6,3,South,2333.0,23.0,207.0,279.0,2,Emergent,0,2519.4082,,,,True
+5,2,3,South,2115.0,21.0,246.0,343.0,3,Urgent,0,2519.4082,,,,True
+5,4,3,South,1309.0,13.0,141.0,165.0,4,Semi-Urgent,0,2519.4082,,,,True
+5,5,3,South,2029.0,20.0,141.0,378.0,-8,Unknown,1,2519.4082,1.0,Home/Residence,0.0,True
+5,1,3,South,2154.0,21.0,102.0,134.0,3,Urgent,0,2519.4082,,,,True
+4,3,3,South,1155.0,11.0,190.0,635.0,2,Emergent,1,18883.701,2.0,Nursing Home,283.0,True
+4,4,3,South,1342.0,13.0,200.0,407.0,3,Urgent,0,18883.701,,,,True
+4,5,3,South,1920.0,19.0,216.0,253.0,3,Urgent,0,18883.701,,,,True
+4,7,3,South,1958.0,19.0,95.0,533.0,3,Urgent,1,18883.701,1.0,Home/Residence,0.0,True
+4,2,3,South,1406.0,14.0,229.0,325.0,4,Semi-Urgent,0,18883.701,,,,True
+5,2,3,South,1156.0,11.0,110.0,124.0,-8,Unknown,0,2692.177,,,,True
+5,4,3,South,1615.0,16.0,178.0,,-8,Unknown,1,2692.177,1.0,Home/Residence,,True
+12,7,3,South,1052.0,10.0,198.0,853.0,3,Urgent,0,5303.504,,,,True
+12,7,3,South,1715.0,17.0,114.0,205.0,3,Urgent,0,5303.504,,,,True
+12,7,3,South,2138.0,21.0,202.0,384.0,3,Urgent,0,5303.504,,,,True
+12,1,3,South,550.0,5.0,122.0,250.0,3,Urgent,0,5303.504,,,,True
+12,1,3,South,1202.0,12.0,148.0,185.0,4,Semi-Urgent,0,5303.504,,,,True
+12,1,3,South,1529.0,15.0,97.0,286.0,3,Urgent,0,5303.504,,,,True
+12,1,3,South,2047.0,20.0,98.0,223.0,3,Urgent,0,5303.504,,,,True
+12,3,3,South,1642.0,16.0,170.0,240.0,4,Semi-Urgent,0,5303.504,,,,True
+12,4,3,South,519.0,5.0,153.0,298.0,-8,Unknown,0,5303.504,,,,True
+12,4,3,South,859.0,8.0,99.0,122.0,3,Urgent,0,5303.504,,,,True
+12,5,3,South,1006.0,10.0,162.0,514.0,3,Urgent,1,5303.504,1.0,Home/Residence,236.0,True
+12,5,3,South,1826.0,18.0,110.0,284.0,3,Urgent,0,5303.504,,,,True
+12,6,3,South,1629.0,16.0,213.0,556.0,3,Urgent,1,5303.504,3.0,Transfer to Another Facility,36.0,True
+12,6,3,South,2141.0,21.0,124.0,257.0,4,Semi-Urgent,0,5303.504,,,,True
+12,7,3,South,1514.0,15.0,121.0,324.0,3,Urgent,0,5303.504,,,,True
+12,1,3,South,826.0,8.0,97.0,180.0,4,Semi-Urgent,0,5303.504,,,,True
+12,1,3,South,1429.0,14.0,214.0,226.0,3,Urgent,0,5303.504,,,,True
+12,1,3,South,2040.0,20.0,274.0,441.0,3,Urgent,0,5303.504,,,,True
+12,2,3,South,826.0,8.0,94.0,202.0,3,Urgent,0,5303.504,,,,True
+12,2,3,South,1103.0,11.0,251.0,346.0,3,Urgent,0,5303.504,,,,True
+12,2,3,South,1413.0,14.0,371.0,447.0,2,Emergent,0,5303.504,,,,True
+12,3,3,South,1018.0,10.0,116.0,628.0,3,Urgent,1,5303.504,1.0,Home/Residence,276.0,True
+12,3,3,South,1912.0,19.0,356.0,513.0,3,Urgent,0,5303.504,,,,True
+12,3,3,South,2207.0,22.0,108.0,253.0,3,Urgent,0,5303.504,,,,True
+12,4,3,South,1447.0,14.0,158.0,283.0,2,Emergent,0,5303.504,,,,True
+12,4,3,South,1759.0,17.0,111.0,121.0,4,Semi-Urgent,0,5303.504,,,,True
+12,5,3,South,138.0,1.0,502.0,782.0,2,Emergent,0,5303.504,,,,True
+12,6,3,South,1712.0,17.0,156.0,250.0,4,Semi-Urgent,0,5303.504,,,,True
+12,7,3,South,1659.0,16.0,171.0,324.0,3,Urgent,0,5303.504,,,,True
+12,7,3,South,2351.0,23.0,137.0,399.0,4,Semi-Urgent,0,5303.504,,,,True
+12,1,3,South,1113.0,11.0,92.0,177.0,4,Semi-Urgent,0,5303.504,,,,True
+12,1,3,South,1423.0,14.0,142.0,222.0,3,Urgent,0,5303.504,,,,True
+12,2,3,South,1310.0,13.0,113.0,348.0,3,Urgent,0,5303.504,,,,True
+12,4,3,South,1612.0,16.0,148.0,210.0,3,Urgent,0,5303.504,,,,True
+12,4,3,South,2017.0,20.0,103.0,218.0,3,Urgent,0,5303.504,,,,True
+12,6,3,South,1049.0,10.0,296.0,761.0,3,Urgent,0,5303.504,,,,True
+12,6,3,South,1251.0,12.0,129.0,639.0,4,Semi-Urgent,0,5303.504,,,,True
+12,6,3,South,1702.0,17.0,113.0,180.0,4,Semi-Urgent,0,5303.504,,,,True
+12,7,3,South,1722.0,17.0,216.0,406.0,4,Semi-Urgent,0,5303.504,,,,True
+12,1,3,South,653.0,6.0,177.0,215.0,4,Semi-Urgent,0,5303.504,,,,True
+1,3,3,South,1441.0,14.0,118.0,221.0,0,No Triage Reported,0,39017.38,,,,True
+1,4,3,South,342.0,3.0,808.0,856.0,0,No Triage Reported,0,39017.38,,,,True
+1,5,3,South,1331.0,13.0,131.0,255.0,0,No Triage Reported,0,39017.38,,,,True
+1,3,3,South,1646.0,16.0,96.0,187.0,0,No Triage Reported,0,39017.38,,,,True
+1,4,3,South,410.0,4.0,104.0,180.0,0,No Triage Reported,0,39017.38,,,,True
+1,6,3,South,1619.0,16.0,123.0,164.0,0,No Triage Reported,0,39017.38,,,,True
+7,2,3,South,1414.0,14.0,126.0,275.0,0,No Triage Reported,0,21733.834,,,,True
+7,5,3,South,1616.0,16.0,105.0,210.0,0,No Triage Reported,0,21733.834,,,,True
+7,2,3,South,116.0,1.0,96.0,122.0,0,No Triage Reported,0,21733.834,,,,True
+1,6,3,South,2159.0,21.0,167.0,244.0,3,Urgent,0,14919.335,,,,True
+1,6,3,South,2115.0,21.0,94.0,170.0,2,Emergent,0,14919.335,,,,True
+2,1,3,South,222.0,2.0,340.0,512.0,3,Urgent,0,14919.335,,,,True
+2,3,3,South,135.0,1.0,390.0,666.0,4,Semi-Urgent,0,14919.335,,,,True
+1,4,3,South,1625.0,16.0,153.0,158.0,3,Urgent,0,14919.335,,,,True
+2,6,3,South,549.0,5.0,101.0,118.0,5,Nonurgent,0,14919.335,,,,True
+2,7,3,South,1601.0,16.0,142.0,219.0,4,Semi-Urgent,0,12788.001,,,,True
+1,3,3,South,1722.0,17.0,118.0,225.0,4,Semi-Urgent,0,12788.001,,,,True
+2,3,3,South,1235.0,12.0,142.0,225.0,3,Urgent,0,12788.001,,,,True
+2,7,3,South,1112.0,11.0,97.0,128.0,4,Semi-Urgent,0,12788.001,,,,True
+11,3,3,South,935.0,9.0,209.0,298.0,4,Semi-Urgent,0,45381.97,,,,True
+11,3,3,South,2249.0,22.0,209.0,217.0,4,Semi-Urgent,0,45381.97,,,,True
+12,7,3,South,1029.0,10.0,123.0,141.0,4,Semi-Urgent,0,45381.97,,,,True
+12,7,3,South,2208.0,22.0,91.0,205.0,3,Urgent,0,45381.97,,,,True
+12,1,3,South,1834.0,18.0,122.0,134.0,4,Semi-Urgent,0,45381.97,,,,True
+12,2,3,South,1033.0,10.0,181.0,195.0,4,Semi-Urgent,0,45381.97,,,,True
+12,2,3,South,1259.0,12.0,168.0,216.0,4,Semi-Urgent,0,45381.97,,,,True
+12,3,3,South,910.0,9.0,119.0,330.0,3,Urgent,0,45381.97,,,,True
+12,3,3,South,1419.0,14.0,152.0,236.0,4,Semi-Urgent,0,45381.97,,,,True
+11,2,3,South,924.0,9.0,156.0,515.0,3,Urgent,0,45381.97,,,,True
+11,6,3,South,31.0,0.0,314.0,336.0,4,Semi-Urgent,0,45381.97,,,,True
+11,6,3,South,1413.0,14.0,105.0,122.0,4,Semi-Urgent,0,45381.97,,,,True
+11,7,3,South,1942.0,19.0,98.0,204.0,3,Urgent,0,45381.97,,,,True
+12,5,3,South,1609.0,16.0,237.0,271.0,4,Semi-Urgent,0,45381.97,,,,True
+12,6,3,South,346.0,3.0,206.0,240.0,4,Semi-Urgent,0,45381.97,,,,True
+12,1,3,South,1556.0,15.0,104.0,225.0,3,Urgent,0,45381.97,,,,True
+12,3,3,South,2111.0,21.0,183.0,349.0,2,Emergent,0,45381.97,,,,True
+12,4,3,South,1307.0,13.0,238.0,356.0,4,Semi-Urgent,0,45381.97,,,,True
+12,4,3,South,1848.0,18.0,170.0,912.0,3,Urgent,0,45381.97,,,,True
+12,5,3,South,533.0,5.0,120.0,255.0,3,Urgent,0,45381.97,,,,True
+12,5,3,South,2243.0,22.0,164.0,195.0,4,Semi-Urgent,0,45381.97,,,,True
+12,6,3,South,834.0,8.0,152.0,181.0,4,Semi-Urgent,0,45381.97,,,,True
+12,6,3,South,944.0,9.0,124.0,365.0,3,Urgent,0,45381.97,,,,True
+12,7,3,South,1002.0,10.0,140.0,153.0,4,Semi-Urgent,0,45381.97,,,,True
+12,7,3,South,1634.0,16.0,135.0,303.0,4,Semi-Urgent,0,45381.97,,,,True
+12,1,3,South,2044.0,20.0,241.0,348.0,3,Urgent,0,45381.97,,,,True
+12,2,3,South,946.0,9.0,129.0,157.0,4,Semi-Urgent,0,45381.97,,,,True
+12,4,3,South,1020.0,10.0,255.0,284.0,2,Emergent,0,45381.97,,,,True
+12,4,3,South,1732.0,17.0,102.0,108.0,4,Semi-Urgent,0,45381.97,,,,True
+12,7,3,South,33.0,0.0,152.0,219.0,3,Urgent,0,45381.97,,,,True
+1,7,3,South,1854.0,18.0,106.0,202.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,4,3,South,1025.0,10.0,127.0,150.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,6,3,South,1921.0,19.0,377.0,695.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,6,3,South,1724.0,17.0,108.0,1133.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,5,3,South,1540.0,15.0,181.0,192.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,5,3,South,1442.0,14.0,288.0,363.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,4,3,South,1436.0,14.0,168.0,350.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,2,3,South,1307.0,13.0,445.0,493.0,7,ED Does Not Conduct Triage,1,10866.917,1.0,Home/Residence,,True
+1,1,3,South,2321.0,23.0,125.0,198.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,6,3,South,234.0,2.0,736.0,826.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,6,3,South,1542.0,15.0,150.0,249.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,2,3,South,1903.0,19.0,105.0,520.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,3,3,South,1352.0,13.0,119.0,309.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,7,3,South,1423.0,14.0,167.0,216.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,7,3,South,2236.0,22.0,139.0,330.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,1,3,South,2126.0,21.0,96.0,541.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,1,3,South,1640.0,16.0,153.0,425.0,7,ED Does Not Conduct Triage,0,10866.917,,,,True
+1,5,3,South,1215.0,12.0,115.0,455.0,2,Emergent,0,27365.2,,,,True
+1,1,3,South,1347.0,13.0,91.0,279.0,2,Emergent,1,27365.2,4.0,Other,,True
+1,4,3,South,2041.0,20.0,112.0,531.0,-8,Unknown,0,12314.34,,,,True
+1,2,3,South,1139.0,11.0,238.0,524.0,1,Immediate,0,12314.34,,,,True
+2,3,3,South,1403.0,14.0,173.0,316.0,3,Urgent,0,12314.34,,,,True
+2,4,3,South,1314.0,13.0,122.0,231.0,4,Semi-Urgent,0,12314.34,,,,True
+2,6,3,South,1410.0,14.0,245.0,637.0,1,Immediate,0,12314.34,,,,True
+10,3,3,South,1558.0,15.0,142.0,474.0,3,Urgent,0,2592.9907,,,,True
+11,4,3,South,1830.0,18.0,103.0,980.0,3,Urgent,0,2592.9907,,,,True
+11,1,3,South,1646.0,16.0,188.0,240.0,2,Emergent,0,2592.9907,,,,True
+11,2,3,South,727.0,7.0,631.0,4675.0,3,Urgent,0,2592.9907,,,,True
+11,4,3,South,1239.0,12.0,91.0,413.0,2,Emergent,0,2592.9907,,,,True
+11,4,3,South,2117.0,21.0,133.0,418.0,-8,Unknown,0,2592.9907,,,,True
+11,5,3,South,1144.0,11.0,254.0,827.0,3,Urgent,1,2592.9907,1.0,Home/Residence,0.0,True
+11,7,3,South,2049.0,20.0,101.0,587.0,3,Urgent,0,2592.9907,,,,True
+11,1,3,South,1816.0,18.0,100.0,1432.0,3,Urgent,0,2592.9907,,,,True
+11,1,3,South,1312.0,13.0,280.0,423.0,2,Emergent,1,2592.9907,2.0,Nursing Home,0.0,True
+12,2,3,South,2119.0,21.0,135.0,269.0,3,Urgent,0,7195.6943,,,,True
+12,4,3,South,2019.0,20.0,160.0,274.0,-8,Unknown,0,7195.6943,,,,True
+12,1,3,South,1201.0,12.0,135.0,208.0,3,Urgent,0,7195.6943,,,,True
+12,2,3,South,1600.0,16.0,172.0,299.0,3,Urgent,0,7195.6943,,,,True
+12,3,3,South,106.0,1.0,98.0,183.0,3,Urgent,0,7195.6943,,,,True
+12,3,3,South,1017.0,10.0,100.0,373.0,3,Urgent,0,7195.6943,,,,True
+12,6,3,South,319.0,3.0,230.0,375.0,3,Urgent,0,7195.6943,,,,True
+12,1,3,South,1842.0,18.0,179.0,201.0,3,Urgent,0,7195.6943,,,,True
+12,5,3,South,1801.0,18.0,172.0,304.0,3,Urgent,0,7195.6943,,,,True
+12,5,3,South,2115.0,21.0,107.0,619.0,3,Urgent,0,7195.6943,,,,True
+12,6,3,South,1602.0,16.0,180.0,287.0,3,Urgent,0,7195.6943,,,,True
+12,1,3,South,1607.0,16.0,413.0,622.0,3,Urgent,0,7195.6943,,,,True
+12,2,3,South,1700.0,17.0,121.0,,4,Semi-Urgent,0,7195.6943,,,,True
+12,2,3,South,2006.0,20.0,257.0,284.0,4,Semi-Urgent,0,7195.6943,,,,True
+12,3,3,South,750.0,7.0,95.0,324.0,3,Urgent,0,7195.6943,,,,True
+12,3,3,South,2016.0,20.0,150.0,165.0,3,Urgent,0,7195.6943,,,,True
+12,4,3,South,801.0,8.0,149.0,319.0,3,Urgent,0,7195.6943,,,,True
+12,4,3,South,1340.0,13.0,109.0,477.0,3,Urgent,0,7195.6943,,,,True
+12,4,3,South,1828.0,18.0,124.0,330.0,3,Urgent,0,7195.6943,,,,True
+12,6,3,South,2344.0,23.0,266.0,348.0,3,Urgent,0,7195.6943,,,,True
+12,1,3,South,2100.0,21.0,127.0,888.0,-9,Blank,0,7195.6943,,,,True
+3,5,3,South,1759.0,17.0,276.0,561.0,-8,Unknown,0,1687.8104,,,,True
+4,5,3,South,1647.0,16.0,116.0,236.0,-8,Unknown,0,1687.8104,,,,True
+11,4,3,South,920.0,9.0,161.0,258.0,-8,Unknown,0,12651.572,,,,True
+11,2,3,South,1535.0,15.0,203.0,350.0,-8,Unknown,0,12651.572,,,,True
+11,6,3,South,910.0,9.0,177.0,276.0,-8,Unknown,0,12651.572,,,,True
+11,1,3,South,1208.0,12.0,201.0,260.0,-8,Unknown,0,12651.572,,,,True
+10,6,3,South,2017.0,20.0,128.0,180.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,824.0,8.0,129.0,134.0,-8,Unknown,0,12651.572,,,,True
+10,7,3,South,853.0,8.0,204.0,248.0,-8,Unknown,0,12651.572,,,,True
+11,3,3,South,1730.0,17.0,129.0,246.0,-8,Unknown,0,12651.572,,,,True
+10,3,3,South,1014.0,10.0,308.0,324.0,-8,Unknown,0,12651.572,,,,True
+11,6,3,South,159.0,1.0,612.0,656.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,145.0,1.0,150.0,208.0,-8,Unknown,0,12651.572,,,,True
+11,1,3,South,335.0,3.0,92.0,111.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,351.0,3.0,228.0,254.0,-8,Unknown,0,12651.572,,,,True
+11,3,3,South,1048.0,10.0,182.0,191.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,1707.0,17.0,412.0,420.0,-8,Unknown,0,12651.572,,,,True
+11,3,3,South,1504.0,15.0,140.0,226.0,-8,Unknown,0,12651.572,,,,True
+11,3,3,South,1818.0,18.0,292.0,338.0,-8,Unknown,0,12651.572,,,,True
+11,7,3,South,2311.0,23.0,204.0,313.0,-8,Unknown,0,12651.572,,,,True
+10,6,3,South,2312.0,23.0,285.0,341.0,-8,Unknown,0,12651.572,,,,True
+10,2,3,South,1854.0,18.0,335.0,421.0,-8,Unknown,0,12651.572,,,,True
+10,4,3,South,1302.0,13.0,167.0,270.0,-8,Unknown,0,12651.572,,,,True
+10,3,3,South,821.0,8.0,153.0,229.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,1843.0,18.0,522.0,600.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,213.0,2.0,146.0,211.0,-8,Unknown,0,12651.572,,,,True
+11,7,3,South,1936.0,19.0,113.0,244.0,-8,Unknown,0,12651.572,,,,True
+11,5,3,South,1732.0,17.0,207.0,286.0,-8,Unknown,0,12651.572,,,,True
+11,1,3,South,1147.0,11.0,216.0,228.0,-8,Unknown,0,12651.572,,,,True
+11,1,3,South,1347.0,13.0,225.0,247.0,-9,Blank,0,12651.572,,,,True
+11,7,3,South,1417.0,14.0,113.0,188.0,-8,Unknown,0,12651.572,,,,True
+11,3,3,South,1252.0,12.0,167.0,473.0,-8,Unknown,0,12651.572,,,,True
+10,7,3,South,1244.0,12.0,183.0,195.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,1307.0,13.0,153.0,199.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,731.0,7.0,141.0,158.0,-8,Unknown,0,12651.572,,,,True
+11,5,3,South,1922.0,19.0,119.0,180.0,-8,Unknown,0,12651.572,,,,True
+10,2,3,South,1242.0,12.0,191.0,211.0,-8,Unknown,0,12651.572,,,,True
+11,2,3,South,1706.0,17.0,149.0,239.0,-8,Unknown,0,12651.572,,,,True
+11,6,3,South,1131.0,11.0,128.0,205.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,1152.0,11.0,205.0,329.0,-8,Unknown,0,12651.572,,,,True
+10,3,3,South,828.0,8.0,127.0,159.0,-8,Unknown,0,12651.572,,,,True
+10,2,3,South,1229.0,12.0,125.0,521.0,-8,Unknown,0,12651.572,,,,True
+10,5,3,South,1159.0,11.0,192.0,204.0,-8,Unknown,0,12651.572,,,,True
+11,6,3,South,1810.0,18.0,213.0,325.0,-8,Unknown,0,12651.572,,,,True
+11,2,3,South,1123.0,11.0,277.0,552.0,-8,Unknown,0,12651.572,,,,True
+11,5,3,South,746.0,7.0,197.0,279.0,-8,Unknown,0,12651.572,,,,True
+11,1,3,South,1126.0,11.0,186.0,241.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,1751.0,17.0,207.0,246.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,1421.0,14.0,146.0,204.0,-8,Unknown,0,12651.572,,,,True
+11,7,3,South,1221.0,12.0,227.0,356.0,-8,Unknown,0,12651.572,,,,True
+11,4,3,South,823.0,8.0,125.0,135.0,-8,Unknown,0,12651.572,,,,True
+10,2,3,South,1940.0,19.0,156.0,331.0,-8,Unknown,0,12651.572,,,,True
+7,3,3,South,1833.0,18.0,97.0,162.0,4,Semi-Urgent,0,27435.174,,,,True
+7,4,3,South,1406.0,14.0,194.0,336.0,3,Urgent,0,27435.174,,,,True
+7,4,3,South,1751.0,17.0,287.0,514.0,3,Urgent,0,27435.174,,,,True
+7,2,3,South,1719.0,17.0,178.0,205.0,3,Urgent,0,27435.174,,,,True
+7,3,3,South,1808.0,18.0,182.0,389.0,4,Semi-Urgent,0,27435.174,,,,True
+7,4,3,South,1741.0,17.0,91.0,274.0,3,Urgent,0,27435.174,,,,True
+7,7,3,South,106.0,1.0,104.0,211.0,4,Semi-Urgent,0,27435.174,,,,True
+7,7,3,South,1730.0,17.0,99.0,,4,Semi-Urgent,0,27435.174,,,,True
+7,2,3,South,1429.0,14.0,107.0,144.0,4,Semi-Urgent,0,27435.174,,,,True
+7,2,3,South,2333.0,23.0,96.0,244.0,3,Urgent,0,27435.174,,,,True
+7,5,3,South,1716.0,17.0,110.0,186.0,5,Nonurgent,0,27435.174,,,,True
+7,6,3,South,1712.0,17.0,136.0,380.0,3,Urgent,0,27435.174,,,,True
+7,6,3,South,2108.0,21.0,118.0,397.0,3,Urgent,0,27435.174,,,,True
+7,7,3,South,1935.0,19.0,95.0,240.0,4,Semi-Urgent,0,27435.174,,,,True
+7,7,3,South,2351.0,23.0,196.0,314.0,4,Semi-Urgent,0,27435.174,,,,True
+7,1,3,South,1039.0,10.0,186.0,241.0,3,Urgent,0,27435.174,,,,True
+7,1,3,South,2209.0,22.0,164.0,378.0,4,Semi-Urgent,0,27435.174,,,,True
+7,2,3,South,1235.0,12.0,254.0,493.0,3,Urgent,0,27435.174,,,,True
+7,4,3,South,936.0,9.0,129.0,206.0,4,Semi-Urgent,0,27435.174,,,,True
+7,4,3,South,1345.0,13.0,106.0,247.0,3,Urgent,0,27435.174,,,,True
+7,4,3,South,1736.0,17.0,183.0,200.0,5,Nonurgent,0,27435.174,,,,True
+7,6,3,South,1736.0,17.0,95.0,201.0,3,Urgent,0,27435.174,,,,True
+8,4,3,South,2136.0,21.0,150.0,1119.0,-8,Unknown,0,31422.758,,,,True
+9,5,3,South,2112.0,21.0,95.0,140.0,-8,Unknown,0,31422.758,,,,True
+9,1,3,South,1524.0,15.0,101.0,496.0,-8,Unknown,0,31422.758,,,,True
+9,2,3,South,1600.0,16.0,94.0,100.0,-8,Unknown,0,31422.758,,,,True
+9,3,3,South,1327.0,13.0,99.0,133.0,-8,Unknown,0,31422.758,,,,True
+9,1,3,South,1919.0,19.0,149.0,202.0,-8,Unknown,0,31422.758,,,,True
+9,2,3,South,1431.0,14.0,110.0,174.0,-8,Unknown,0,31422.758,,,,True
+9,5,3,South,1534.0,15.0,113.0,121.0,-8,Unknown,0,31422.758,,,,True
+9,1,3,South,1946.0,19.0,176.0,193.0,-8,Unknown,0,31422.758,,,,True
+9,3,3,South,1026.0,10.0,94.0,148.0,-8,Unknown,0,31422.758,,,,True
+9,1,3,South,1713.0,17.0,110.0,134.0,-8,Unknown,0,31422.758,,,,True
+4,2,3,South,1321.0,13.0,153.0,409.0,4,Semi-Urgent,0,9414.808,,,,True
+4,4,3,South,422.0,4.0,108.0,203.0,3,Urgent,0,9414.808,,,,True
+4,7,3,South,910.0,9.0,102.0,135.0,4,Semi-Urgent,0,9414.808,,,,True
+4,1,3,South,812.0,8.0,93.0,189.0,4,Semi-Urgent,1,9414.808,,,,True
+8,3,3,South,2249.0,22.0,164.0,259.0,3,Urgent,1,3866.5298,1.0,Home/Residence,0.0,True
+8,4,3,South,1008.0,10.0,125.0,298.0,2,Emergent,0,3866.5298,,,,True
+9,6,3,South,828.0,8.0,139.0,232.0,3,Urgent,1,3866.5298,1.0,Home/Residence,0.0,True
+9,6,3,South,1752.0,17.0,113.0,343.0,3,Urgent,1,3866.5298,1.0,Home/Residence,0.0,True
+9,6,3,South,2300.0,23.0,149.0,1350.0,2,Emergent,1,3866.5298,2.0,Nursing Home,0.0,True
+9,7,3,South,1754.0,17.0,240.0,275.0,4,Semi-Urgent,0,3866.5298,,,,True
+9,7,3,South,2347.0,23.0,246.0,318.0,3,Urgent,0,3866.5298,,,,True
+9,1,3,South,1013.0,10.0,119.0,837.0,3,Urgent,0,3866.5298,,,,True
+9,4,3,South,2227.0,22.0,119.0,359.0,3,Urgent,0,3866.5298,,,,True
+9,6,3,South,1732.0,17.0,127.0,246.0,4,Semi-Urgent,0,3866.5298,,,,True
+9,7,3,South,1858.0,18.0,157.0,350.0,3,Urgent,0,3866.5298,,,,True
+9,1,3,South,2220.0,22.0,164.0,214.0,3,Urgent,0,3866.5298,,,,True
+9,2,3,South,1154.0,11.0,122.0,376.0,3,Urgent,0,3866.5298,,,,True
+9,3,3,South,1814.0,18.0,256.0,292.0,3,Urgent,0,3866.5298,,,,True
+9,5,3,South,109.0,1.0,315.0,874.0,3,Urgent,0,3866.5298,,,,True
+9,6,3,South,730.0,7.0,280.0,341.0,3,Urgent,0,3866.5298,,,,True
+9,6,3,South,1621.0,16.0,331.0,1264.0,2,Emergent,0,3866.5298,,,,True
+9,7,3,South,1805.0,18.0,118.0,211.0,3,Urgent,0,3866.5298,,,,True
+9,1,3,South,923.0,9.0,153.0,184.0,4,Semi-Urgent,0,3866.5298,,,,True
+9,1,3,South,1405.0,14.0,396.0,1119.0,2,Emergent,0,3866.5298,,,,True
+9,2,3,South,1819.0,18.0,187.0,1424.0,3,Urgent,0,3866.5298,,,,True
+9,3,3,South,1040.0,10.0,146.0,286.0,3,Urgent,0,3866.5298,,,,True
+9,4,3,South,1024.0,10.0,330.0,366.0,3,Urgent,0,3866.5298,,,,True
+9,4,3,South,1423.0,14.0,114.0,426.0,3,Urgent,0,3866.5298,,,,True
+9,4,3,South,1748.0,17.0,203.0,237.0,4,Semi-Urgent,0,3866.5298,,,,True
+9,4,3,South,2214.0,22.0,177.0,1338.0,3,Urgent,1,3866.5298,1.0,Home/Residence,0.0,True
+9,6,3,South,928.0,9.0,131.0,1807.0,2,Emergent,0,3866.5298,,,,True
+9,6,3,South,1323.0,13.0,246.0,289.0,5,Nonurgent,0,3866.5298,,,,True
+9,6,3,South,1834.0,18.0,140.0,235.0,4,Semi-Urgent,0,3866.5298,,,,True
+9,1,3,South,1157.0,11.0,462.0,981.0,3,Urgent,0,3866.5298,,,,True
+7,3,3,South,2001.0,20.0,118.0,329.0,4,Semi-Urgent,0,57925.5,,,,True
+7,3,3,South,304.0,3.0,384.0,537.0,3,Urgent,0,57925.5,,,,True
+7,6,3,South,2248.0,22.0,367.0,529.0,4,Semi-Urgent,0,57925.5,,,,True
+7,1,3,South,1903.0,19.0,116.0,374.0,3,Urgent,0,57925.5,,,,True
+7,4,3,South,1312.0,13.0,189.0,350.0,3,Urgent,0,57925.5,,,,True
+7,5,3,South,1224.0,12.0,197.0,486.0,3,Urgent,0,57925.5,,,,True
+7,7,3,South,1938.0,19.0,117.0,155.0,4,Semi-Urgent,0,57925.5,,,,True
+7,7,3,South,1718.0,17.0,105.0,354.0,2,Emergent,0,57925.5,,,,True
+7,1,3,South,545.0,5.0,190.0,238.0,4,Semi-Urgent,0,57925.5,,,,True
+7,3,3,South,1440.0,14.0,239.0,500.0,-8,Unknown,0,57925.5,,,,True
+7,1,3,South,1452.0,14.0,290.0,447.0,-8,Unknown,0,57925.5,,,,True
+12,2,3,South,1633.0,16.0,189.0,479.0,7,ED Does Not Conduct Triage,0,20735.13,,,,True
+12,1,3,South,928.0,9.0,122.0,188.0,3,Urgent,0,12797.367,,,,True
+12,4,3,South,1839.0,18.0,130.0,289.0,2,Emergent,0,12797.367,,,,True
+12,4,3,South,246.0,2.0,122.0,344.0,3,Urgent,0,12797.367,,,,True
+12,3,3,South,1127.0,11.0,91.0,273.0,3,Urgent,0,12797.367,,,,True
+12,2,3,South,1825.0,18.0,151.0,178.0,3,Urgent,0,12797.367,,,,True
+12,1,3,South,1742.0,17.0,119.0,168.0,4,Semi-Urgent,0,12797.367,,,,True
+12,1,3,South,725.0,7.0,123.0,143.0,4,Semi-Urgent,0,12797.367,,,,True
+12,5,3,South,1427.0,14.0,148.0,156.0,0,No Triage Reported,0,5757.1406,,,,True
+12,6,3,South,1339.0,13.0,92.0,242.0,0,No Triage Reported,0,5757.1406,,,,True
+12,6,3,South,2125.0,21.0,97.0,139.0,0,No Triage Reported,0,5757.1406,,,,True
+12,2,3,South,233.0,2.0,130.0,169.0,0,No Triage Reported,1,5757.1406,1.0,Home/Residence,,True
+12,4,3,South,218.0,2.0,130.0,343.0,0,No Triage Reported,1,5757.1406,2.0,Nursing Home,,True
+2,2,3,South,203.0,2.0,788.0,940.0,3,Urgent,0,4134.2607,,,,True
+2,6,3,South,712.0,7.0,118.0,215.0,3,Urgent,0,4134.2607,,,,True
+2,6,3,South,122.0,1.0,839.0,955.0,-8,Unknown,0,4134.2607,,,,True
+2,2,3,South,1205.0,12.0,129.0,223.0,0,No Triage Reported,0,4134.2607,,,,True
+3,4,3,South,633.0,6.0,98.0,220.0,0,No Triage Reported,0,4134.2607,,,,True
+11,4,3,South,330.0,3.0,227.0,276.0,4,Semi-Urgent,0,2700.9336,,,,True
+12,2,3,South,314.0,3.0,174.0,899.0,3,Urgent,0,2700.9336,,,,True
+12,1,3,South,2134.0,21.0,406.0,478.0,4,Semi-Urgent,0,2700.9336,,,,True
+12,4,3,South,2240.0,22.0,159.0,485.0,4,Semi-Urgent,0,2700.9336,,,,True
+12,7,3,South,310.0,3.0,448.0,535.0,3,Urgent,0,2700.9336,,,,True
+3,3,3,South,146.0,1.0,133.0,156.0,4,Semi-Urgent,0,3359.2107,,,,True
+2,6,3,South,2030.0,20.0,333.0,484.0,4,Semi-Urgent,0,3359.2107,,,,True
+3,4,3,South,503.0,5.0,104.0,182.0,4,Semi-Urgent,0,3359.2107,,,,True
+11,4,3,South,1330.0,13.0,109.0,402.0,3,Urgent,0,13312.926,,,,True
+11,7,3,South,1528.0,15.0,110.0,206.0,3,Urgent,0,13312.926,,,,True
+11,3,3,South,1133.0,11.0,121.0,252.0,2,Emergent,0,13312.926,,,,True
+11,2,3,South,1419.0,14.0,139.0,232.0,3,Urgent,0,13312.926,,,,True
+11,2,3,South,1537.0,15.0,107.0,312.0,4,Semi-Urgent,0,11553.079,,,,True
+8,1,3,South,429.0,4.0,182.0,662.0,-8,Unknown,0,14835.713,,,,True
+8,1,3,South,2219.0,22.0,194.0,357.0,-8,Unknown,0,14835.713,,,,True
+8,6,3,South,8.0,0.0,306.0,454.0,3,Urgent,0,14835.713,,,,True
+8,1,3,South,1648.0,16.0,156.0,370.0,3,Urgent,0,14835.713,,,,True
+8,1,3,South,1339.0,13.0,100.0,143.0,3,Urgent,0,14835.713,,,,True
+8,5,3,South,2245.0,22.0,168.0,215.0,3,Urgent,0,14835.713,,,,True
+8,1,3,South,1312.0,13.0,100.0,185.0,3,Urgent,0,14835.713,,,,True
+10,2,3,South,1437.0,14.0,105.0,139.0,-8,Unknown,0,13092.816,,,,True
+10,2,3,South,944.0,9.0,103.0,124.0,-8,Unknown,0,13092.816,,,,True
+10,7,3,South,1741.0,17.0,119.0,274.0,-8,Unknown,0,13092.816,,,,True
+10,1,3,South,1230.0,12.0,203.0,619.0,-8,Unknown,0,13092.816,,,,True
+11,6,3,South,1457.0,14.0,94.0,299.0,-8,Unknown,0,13092.816,,,,True
+10,5,3,South,2221.0,22.0,194.0,366.0,-8,Unknown,0,13092.816,,,,True
+10,5,3,South,1910.0,19.0,122.0,146.0,-8,Unknown,0,13092.816,,,,True
+10,6,3,South,1708.0,17.0,174.0,258.0,-8,Unknown,0,13092.816,,,,True
+11,3,3,South,903.0,9.0,178.0,197.0,-8,Unknown,0,13092.816,,,,True
+11,2,3,South,1242.0,12.0,102.0,216.0,-8,Unknown,0,1213.7332,,,,True
+11,3,3,South,1324.0,13.0,104.0,259.0,-8,Unknown,0,1213.7332,,,,True
+11,3,3,South,1906.0,19.0,100.0,237.0,-8,Unknown,0,1213.7332,,,,True
+11,6,3,South,536.0,5.0,161.0,161.0,-8,Unknown,0,1213.7332,,,,True
+12,6,3,South,1423.0,14.0,112.0,256.0,-8,Unknown,0,1213.7332,,,,True
+12,5,3,South,1419.0,14.0,159.0,309.0,-8,Unknown,0,1213.7332,,,,True
+12,2,3,South,1252.0,12.0,188.0,424.0,-8,Unknown,0,1213.7332,,,,True
+12,4,3,South,1141.0,11.0,259.0,529.0,-8,Unknown,0,1213.7332,,,,True
+12,4,3,South,1835.0,18.0,127.0,731.0,-8,Unknown,0,1213.7332,,,,True
+11,3,3,South,1827.0,18.0,239.0,285.0,-8,Unknown,0,1213.7332,,,,True
+11,3,3,South,1154.0,11.0,279.0,359.0,-8,Unknown,0,1213.7332,,,,True
+11,1,3,South,1618.0,16.0,98.0,229.0,-8,Unknown,0,1213.7332,,,,True
+11,2,3,South,226.0,2.0,184.0,277.0,-8,Unknown,0,1213.7332,,,,True
+12,7,3,South,1508.0,15.0,112.0,323.0,-8,Unknown,1,1213.7332,1.0,Home/Residence,0.0,True
+12,7,3,South,1932.0,19.0,92.0,213.0,-8,Unknown,0,1213.7332,,,,True
+12,3,3,South,732.0,7.0,99.0,173.0,-8,Unknown,0,1213.7332,,,,True
+12,4,3,South,621.0,6.0,99.0,127.0,-8,Unknown,0,1213.7332,,,,True
+12,4,3,South,2156.0,21.0,91.0,245.0,-8,Unknown,0,1213.7332,,,,True
+12,6,3,South,1452.0,14.0,138.0,241.0,-8,Unknown,0,1213.7332,,,,True
+12,6,3,South,1808.0,18.0,104.0,469.0,-8,Unknown,0,1213.7332,,,,True
+11,2,3,South,1923.0,19.0,117.0,962.0,-8,Unknown,1,1213.7332,1.0,Home/Residence,,True
+12,3,3,South,1805.0,18.0,236.0,308.0,-8,Unknown,0,1213.7332,,,,True
+11,3,3,South,1445.0,14.0,371.0,467.0,-8,Unknown,0,1213.7332,,,,True
+11,3,3,South,2301.0,23.0,209.0,340.0,-8,Unknown,0,1213.7332,,,,True
+11,4,3,South,1706.0,17.0,108.0,244.0,-8,Unknown,0,1213.7332,,,,True
+12,2,3,South,1610.0,16.0,225.0,1776.0,-8,Unknown,1,1213.7332,1.0,Home/Residence,1440.0,True
+4,3,3,South,54.0,0.0,557.0,1039.0,-8,Unknown,0,57925.5,,,,True
+5,4,3,South,1421.0,14.0,129.0,515.0,3,Urgent,1,23537.02,3.0,Transfer to Another Facility,244.0,True
+6,1,3,South,2015.0,20.0,107.0,481.0,3,Urgent,0,23537.02,,,,True
+6,6,3,South,1535.0,15.0,121.0,400.0,3,Urgent,0,23537.02,,,,True
+6,5,3,South,1855.0,18.0,106.0,125.0,3,Urgent,0,23537.02,,,,True
+6,4,3,South,2258.0,22.0,237.0,448.0,3,Urgent,0,23537.02,,,,True
+5,3,3,South,1245.0,12.0,91.0,206.0,3,Urgent,1,23537.02,,,,True
+6,4,3,South,924.0,9.0,164.0,321.0,3,Urgent,0,23537.02,,,,True
+5,1,3,South,1858.0,18.0,125.0,522.0,3,Urgent,0,23537.02,,,,True
+5,5,3,South,1228.0,12.0,222.0,542.0,3,Urgent,0,23537.02,,,,True
+5,2,3,South,1005.0,10.0,141.0,330.0,3,Urgent,0,23537.02,,,,True
+5,2,3,South,1205.0,12.0,96.0,310.0,3,Urgent,0,23537.02,,,,True
+1,3,3,South,1522.0,15.0,110.0,,3,Urgent,0,10070.672,,,,True
+1,6,3,South,1644.0,16.0,93.0,125.0,4,Semi-Urgent,0,10070.672,,,,True
+2,6,3,South,1044.0,10.0,222.0,354.0,3,Urgent,0,10070.672,,,,True
+2,4,3,South,1741.0,17.0,128.0,422.0,4,Semi-Urgent,0,10070.672,,,,True
+2,4,3,South,1410.0,14.0,154.0,375.0,3,Urgent,0,10070.672,,,,True
+1,6,3,South,1324.0,13.0,102.0,395.0,3,Urgent,0,10070.672,,,,True
+1,5,3,South,1734.0,17.0,159.0,325.0,3,Urgent,0,10070.672,,,,True
+8,2,3,South,947.0,9.0,119.0,133.0,3,Urgent,0,56549.562,,,,True
+8,1,3,South,1315.0,13.0,132.0,162.0,3,Urgent,0,56549.562,,,,True
+8,4,3,South,1420.0,14.0,91.0,301.0,4,Semi-Urgent,0,56549.562,,,,True
+8,2,3,South,2226.0,22.0,99.0,248.0,4,Semi-Urgent,0,56549.562,,,,True
+8,3,3,South,1755.0,17.0,99.0,285.0,3,Urgent,0,29640.057,,,,True
+8,4,3,South,1902.0,19.0,179.0,283.0,4,Semi-Urgent,0,29640.057,,,,True
+8,5,3,South,2003.0,20.0,102.0,118.0,4,Semi-Urgent,0,29640.057,,,,True
+10,6,3,South,1110.0,11.0,110.0,255.0,3,Urgent,0,395.827,,,,True
+10,3,3,South,1320.0,13.0,156.0,170.0,4,Semi-Urgent,0,395.827,,,,True
+2,5,3,South,2324.0,23.0,147.0,373.0,-8,Unknown,0,1686.9572,,,,True
+2,3,3,South,1846.0,18.0,110.0,2832.0,2,Emergent,0,1686.9572,,,,True
+2,6,3,South,2139.0,21.0,296.0,854.0,3,Urgent,0,1686.9572,,,,True
+2,1,3,South,43.0,0.0,136.0,385.0,3,Urgent,0,1686.9572,,,,True
+3,6,3,South,1518.0,15.0,167.0,1027.0,2,Emergent,0,1686.9572,,,,True
+3,7,3,South,1805.0,18.0,92.0,1842.0,2,Emergent,0,1686.9572,,,,True
+3,7,3,South,2313.0,23.0,196.0,293.0,5,Nonurgent,0,1686.9572,,,,True
+3,4,3,South,609.0,6.0,192.0,597.0,4,Semi-Urgent,0,1686.9572,,,,True
+2,7,3,South,47.0,0.0,137.0,168.0,4,Semi-Urgent,0,1149.5966,,,,True
+3,6,3,South,1013.0,10.0,92.0,107.0,5,Nonurgent,0,1149.5966,,,,True
+11,7,3,South,1153.0,11.0,312.0,457.0,3,Urgent,0,17061.426,,,,True
+8,3,3,South,1506.0,15.0,101.0,110.0,4,Semi-Urgent,0,45248.688,,,,True
+8,3,3,South,1003.0,10.0,166.0,213.0,4,Semi-Urgent,0,10285.799,,,,True
+8,7,3,South,1251.0,12.0,182.0,401.0,2,Emergent,0,36375.27,,,,True
+8,3,3,South,1810.0,18.0,120.0,164.0,4,Semi-Urgent,0,15966.989,,,,True
+8,6,3,South,1123.0,11.0,124.0,555.0,3,Urgent,0,15966.989,,,,True
+6,4,3,South,556.0,5.0,91.0,127.0,4,Semi-Urgent,0,5597.363,,,,True
+6,6,3,South,2018.0,20.0,112.0,366.0,5,Nonurgent,0,5597.363,,,,True
+6,5,3,South,2140.0,21.0,131.0,219.0,4,Semi-Urgent,0,5597.363,,,,True
+6,1,3,South,2056.0,20.0,147.0,177.0,-8,Unknown,0,5597.363,,,,True
+6,6,3,South,11.0,0.0,133.0,210.0,3,Urgent,0,5597.363,,,,True
+6,7,3,South,835.0,8.0,105.0,131.0,-8,Unknown,0,5597.363,,,,True
+6,1,3,South,2245.0,22.0,155.0,207.0,-8,Unknown,0,5597.363,,,,True
+6,6,3,South,1347.0,13.0,118.0,148.0,-8,Unknown,0,5597.363,,,,True
+6,4,3,South,2335.0,23.0,143.0,233.0,-8,Unknown,0,5597.363,,,,True
+6,4,3,South,843.0,8.0,158.0,181.0,-8,Unknown,0,5597.363,,,,True
+10,2,3,South,612.0,6.0,603.0,852.0,-8,Unknown,0,10491.696,,,,True
+6,6,4,West,2323.0,23.0,112.0,430.0,3,Urgent,0,11803.386,,,,True
+5,2,4,West,1750.0,17.0,92.0,339.0,3,Urgent,0,11803.386,,,,True
+6,6,4,West,2227.0,22.0,110.0,387.0,3,Urgent,0,11803.386,,,,True
+1,3,4,West,1605.0,16.0,275.0,1423.0,3,Urgent,1,10411.492,,,0.0,True
+1,4,4,West,1126.0,11.0,184.0,641.0,3,Urgent,1,10411.492,1.0,Home/Residence,0.0,True
+1,4,4,West,1924.0,19.0,146.0,285.0,3,Urgent,0,10411.492,,,,True
+1,6,4,West,1239.0,12.0,184.0,336.0,3,Urgent,0,10411.492,,,,True
+1,2,4,West,338.0,3.0,168.0,208.0,3,Urgent,0,10411.492,,,,True
+2,1,4,West,2119.0,21.0,140.0,203.0,4,Semi-Urgent,0,10411.492,,,,True
+1,6,4,West,1506.0,15.0,109.0,513.0,3,Urgent,0,8100.974,,,,True
+1,3,4,West,1717.0,17.0,169.0,227.0,3,Urgent,0,4626.2725,,,,True
+1,4,4,West,2211.0,22.0,99.0,198.0,3,Urgent,0,4626.2725,,,,True
+1,6,4,West,1800.0,18.0,117.0,206.0,4,Semi-Urgent,0,4626.2725,,,,True
+1,3,4,West,1809.0,18.0,206.0,359.0,4,Semi-Urgent,0,4626.2725,,,,True
+1,2,4,West,1309.0,13.0,118.0,283.0,4,Semi-Urgent,0,4626.2725,,,,True
+1,2,4,West,2124.0,21.0,99.0,231.0,3,Urgent,0,4626.2725,,,,True
+2,4,4,West,1124.0,11.0,121.0,146.0,4,Semi-Urgent,0,4626.2725,,,,True
+2,5,4,West,110.0,1.0,173.0,299.0,2,Emergent,0,4626.2725,,,,True
+2,1,4,West,1336.0,13.0,110.0,697.0,-8,Unknown,0,19141.494,,,,True
+6,1,4,West,456.0,4.0,839.0,2463.0,-9,Blank,0,402.5173,,,,True
+6,1,4,West,933.0,9.0,743.0,778.0,3,Urgent,1,737.9484,4.0,Other,354.0,True
+5,5,4,West,2334.0,23.0,110.0,256.0,4,Semi-Urgent,0,20092.021,,,,True
+5,4,4,West,1000.0,10.0,104.0,284.0,3,Urgent,0,20092.021,,,,True
+5,3,4,West,2042.0,20.0,92.0,231.0,3,Urgent,0,20092.021,,,,True
+5,6,4,West,1754.0,17.0,117.0,1801.0,3,Urgent,0,20092.021,,,,True
+6,6,4,West,1938.0,19.0,167.0,281.0,3,Urgent,0,20092.021,,,,True
+5,4,4,West,2133.0,21.0,149.0,227.0,4,Semi-Urgent,0,20092.021,,,,True
+5,5,4,West,1710.0,17.0,245.0,530.0,3,Urgent,0,20092.021,,,,True
+5,3,4,West,1955.0,19.0,125.0,351.0,3,Urgent,0,20092.021,,,,True
+5,3,4,West,1333.0,13.0,139.0,182.0,3,Urgent,0,20092.021,,,,True
+5,3,4,West,1127.0,11.0,99.0,336.0,3,Urgent,0,20092.021,,,,True
+6,7,4,West,1818.0,18.0,132.0,248.0,3,Urgent,0,20092.021,,,,True
+5,1,4,West,2036.0,20.0,140.0,3365.0,3,Urgent,0,20092.021,,,,True
+12,3,4,West,1208.0,12.0,268.0,282.0,-8,Unknown,1,3157.0508,1.0,Home/Residence,,True
+12,1,4,West,1306.0,13.0,106.0,124.0,3,Urgent,0,3157.0508,,,,True
+8,4,4,West,2106.0,21.0,148.0,343.0,3,Urgent,0,31316.238,,,,True
+8,3,4,West,1936.0,19.0,122.0,202.0,3,Urgent,0,31316.238,,,,True
+8,4,4,West,28.0,0.0,103.0,119.0,3,Urgent,0,31316.238,,,,True
+9,5,4,West,1843.0,18.0,162.0,336.0,3,Urgent,0,31316.238,,,,True
+9,3,4,West,1124.0,11.0,122.0,349.0,2,Emergent,0,31316.238,,,,True
+7,2,4,West,1619.0,16.0,127.0,309.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,3,4,West,1148.0,11.0,141.0,233.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,3,4,West,1606.0,16.0,172.0,189.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,6,4,West,1141.0,11.0,130.0,304.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,7,4,West,1059.0,10.0,138.0,243.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,1,4,West,53.0,0.0,148.0,357.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,3,4,West,1231.0,12.0,92.0,371.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,4,4,West,1934.0,19.0,161.0,184.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,7,4,West,905.0,9.0,121.0,137.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,2,4,West,1118.0,11.0,126.0,188.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,6,4,West,2305.0,23.0,165.0,250.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,4,4,West,1604.0,16.0,116.0,185.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+7,1,4,West,2029.0,20.0,135.0,156.0,7,ED Does Not Conduct Triage,0,5338.012,,,,True
+4,2,4,West,2122.0,21.0,144.0,212.0,4,Semi-Urgent,0,15613.537,,,,True
+4,4,4,West,254.0,2.0,194.0,456.0,3,Urgent,0,15613.537,,,,True
+4,4,4,West,1332.0,13.0,143.0,356.0,3,Urgent,0,15613.537,,,,True
+4,4,4,West,1911.0,19.0,203.0,354.0,4,Semi-Urgent,0,15613.537,,,,True
+4,5,4,West,2221.0,22.0,93.0,179.0,4,Semi-Urgent,0,15613.537,,,,True
+4,6,4,West,1840.0,18.0,159.0,287.0,4,Semi-Urgent,0,15613.537,,,,True
+4,7,4,West,420.0,4.0,251.0,298.0,4,Semi-Urgent,0,15613.537,,,,True
+4,7,4,West,2202.0,22.0,137.0,429.0,4,Semi-Urgent,0,15613.537,,,,True
+4,2,4,West,1546.0,15.0,185.0,292.0,3,Urgent,0,15613.537,,,,True
+4,2,4,West,2124.0,21.0,167.0,390.0,3,Urgent,0,15613.537,,,,True
+4,3,4,West,2125.0,21.0,254.0,332.0,4,Semi-Urgent,0,15613.537,,,,True
+4,4,4,West,1100.0,11.0,126.0,188.0,4,Semi-Urgent,0,15613.537,,,,True
+4,4,4,West,1652.0,16.0,225.0,262.0,4,Semi-Urgent,0,15613.537,,,,True
+4,4,4,West,2144.0,21.0,584.0,735.0,4,Semi-Urgent,0,15613.537,,,,True
+4,5,4,West,1016.0,10.0,279.0,341.0,4,Semi-Urgent,0,15613.537,,,,True
+4,6,4,West,1759.0,17.0,301.0,371.0,4,Semi-Urgent,0,15613.537,,,,True
+4,7,4,West,1454.0,14.0,160.0,378.0,3,Urgent,0,15613.537,,,,True
+4,1,4,West,1624.0,16.0,141.0,166.0,4,Semi-Urgent,0,15613.537,,,,True
+4,2,4,West,931.0,9.0,113.0,156.0,4,Semi-Urgent,0,15613.537,,,,True
+4,2,4,West,1432.0,14.0,240.0,580.0,3,Urgent,0,15613.537,,,,True
+4,3,4,West,1809.0,18.0,176.0,288.0,3,Urgent,0,15613.537,,,,True
+4,4,4,West,109.0,1.0,290.0,381.0,4,Semi-Urgent,0,15613.537,,,,True
+4,4,4,West,1101.0,11.0,170.0,294.0,4,Semi-Urgent,0,15613.537,,,,True
+4,4,4,West,1643.0,16.0,270.0,328.0,3,Urgent,0,15613.537,,,,True
+4,4,4,West,2142.0,21.0,355.0,543.0,4,Semi-Urgent,0,15613.537,,,,True
+4,5,4,West,956.0,9.0,139.0,265.0,3,Urgent,0,15613.537,,,,True
+4,5,4,West,2120.0,21.0,274.0,391.0,4,Semi-Urgent,0,15613.537,,,,True
+4,6,4,West,1524.0,15.0,188.0,360.0,5,Nonurgent,0,15613.537,,,,True
+4,6,4,West,2119.0,21.0,151.0,304.0,3,Urgent,0,15613.537,,,,True
+4,7,4,West,858.0,8.0,152.0,386.0,3,Urgent,0,15613.537,,,,True
+7,4,4,West,1407.0,14.0,128.0,,7,ED Does Not Conduct Triage,0,1240.6246,,,,True
+7,5,4,West,1729.0,17.0,121.0,,7,ED Does Not Conduct Triage,0,1240.6246,,,,True
+7,3,4,West,1344.0,13.0,151.0,,7,ED Does Not Conduct Triage,0,1240.6246,,,,True
+7,1,4,West,1442.0,14.0,93.0,,7,ED Does Not Conduct Triage,0,1240.6246,,,,True
+12,3,4,West,1252.0,12.0,96.0,391.0,3,Urgent,0,14376.125,,,,True
+12,7,4,West,424.0,4.0,129.0,331.0,4,Semi-Urgent,0,14376.125,,,,True
+11,7,4,West,1228.0,12.0,118.0,227.0,3,Urgent,0,5482.036,,,,True
+11,3,4,West,2025.0,20.0,132.0,439.0,4,Semi-Urgent,0,5482.036,,,,True
+12,1,4,West,2057.0,20.0,107.0,139.0,4,Semi-Urgent,0,5482.036,,,,True
+6,2,4,West,1439.0,14.0,118.0,151.0,7,ED Does Not Conduct Triage,0,351.4839,,,,True
+6,2,4,West,1043.0,10.0,98.0,343.0,7,ED Does Not Conduct Triage,0,351.4839,,,,True
+6,4,4,West,1834.0,18.0,157.0,567.0,7,ED Does Not Conduct Triage,1,351.4839,1.0,Home/Residence,0.0,True
+6,5,4,West,1230.0,12.0,99.0,237.0,7,ED Does Not Conduct Triage,0,351.4839,,,,True
+3,2,4,West,2009.0,20.0,99.0,341.0,3,Urgent,0,20657.443,,,,True
+3,5,4,West,35.0,0.0,93.0,182.0,3,Urgent,0,20657.443,,,,True
+3,4,4,West,1124.0,11.0,155.0,352.0,3,Urgent,0,20657.443,,,,True
+3,7,4,West,1924.0,19.0,182.0,459.0,3,Urgent,0,24147.84,,,,True
+3,2,4,West,1706.0,17.0,109.0,221.0,3,Urgent,0,24147.84,,,,True
+3,4,4,West,1808.0,18.0,116.0,281.0,3,Urgent,0,24147.84,,,,True
+3,5,4,West,1127.0,11.0,127.0,298.0,3,Urgent,0,24147.84,,,,True
+4,2,4,West,1639.0,16.0,93.0,382.0,2,Emergent,1,2441.885,1.0,Home/Residence,0.0,True
+3,3,4,West,538.0,5.0,107.0,573.0,3,Urgent,0,8213.476,,,,True
+11,7,4,West,1249.0,12.0,98.0,224.0,7,ED Does Not Conduct Triage,0,12314.592,,,,True
+1,3,4,West,2340.0,23.0,155.0,1047.0,4,Semi-Urgent,0,2178.6057,,,,True
+1,7,4,West,403.0,4.0,111.0,1036.0,3,Urgent,1,2178.6057,1.0,Home/Residence,765.0,True
+2,1,4,West,1730.0,17.0,99.0,1495.0,3,Urgent,0,2178.6057,,,,True
+11,3,4,West,1358.0,13.0,145.0,183.0,4,Semi-Urgent,0,18591.7,,,,True
+2,6,4,West,1521.0,15.0,192.0,599.0,-8,Unknown,0,3932.4502,,,,True
+3,5,4,West,1816.0,18.0,168.0,370.0,-8,Unknown,0,3932.4502,,,,True
+2,3,4,West,1302.0,13.0,114.0,173.0,-8,Unknown,0,3932.4502,,,,True
+3,7,4,West,308.0,3.0,104.0,134.0,-8,Unknown,0,3932.4502,,,,True
+3,3,4,West,1824.0,18.0,188.0,214.0,-8,Unknown,0,3932.4502,,,,True
+2,3,4,West,1302.0,13.0,114.0,173.0,-8,Unknown,0,3932.4502,,,,True
+3,5,4,West,1918.0,19.0,102.0,252.0,-8,Unknown,0,3932.4502,,,,True
+3,5,4,West,1920.0,19.0,136.0,332.0,-8,Unknown,0,3932.4502,,,,True
+3,3,4,West,1838.0,18.0,198.0,233.0,-8,Unknown,0,3932.4502,,,,True
+3,3,4,West,1824.0,18.0,188.0,237.0,-8,Unknown,0,3932.4502,,,,True
+3,3,4,West,304.0,3.0,101.0,166.0,-8,Unknown,0,3932.4502,,,,True
+8,4,4,West,2034.0,20.0,198.0,309.0,-8,Unknown,0,18803.986,,,,True
+8,4,4,West,2007.0,20.0,199.0,263.0,-8,Unknown,0,18803.986,,,,True
+8,4,4,West,2000.0,20.0,179.0,320.0,-8,Unknown,0,18803.986,,,,True
+9,4,4,West,918.0,9.0,131.0,175.0,-8,Unknown,0,18803.986,,,,True
+9,4,4,West,1638.0,16.0,122.0,1387.0,-8,Unknown,0,18803.986,,,,True
+9,2,4,West,2112.0,21.0,142.0,260.0,-8,Unknown,0,18803.986,,,,True
+9,2,4,West,2106.0,21.0,105.0,,-8,Unknown,0,37125.77,,,,True
+9,3,4,West,1209.0,12.0,137.0,293.0,-8,Unknown,0,5514.3657,,,,True
+6,3,4,West,1941.0,19.0,200.0,222.0,-8,Unknown,0,12498.243,,,,True
+6,4,4,West,1725.0,17.0,185.0,212.0,0,No Triage Reported,0,12498.243,,,,True
+6,3,4,West,901.0,9.0,142.0,310.0,-9,Blank,0,12498.243,,,,True
+6,6,4,West,2023.0,20.0,104.0,135.0,0,No Triage Reported,0,12498.243,,,,True
+6,2,4,West,1559.0,15.0,92.0,112.0,-8,Unknown,0,12498.243,,,,True
+6,3,4,West,1239.0,12.0,275.0,481.0,-8,Unknown,0,12498.243,,,,True
+6,2,4,West,1150.0,11.0,347.0,603.0,-8,Unknown,0,12498.243,,,,True
+6,2,4,West,1435.0,14.0,261.0,459.0,-8,Unknown,0,12498.243,,,,True
+6,1,4,West,1246.0,12.0,133.0,402.0,-8,Unknown,0,12498.243,,,,True
+6,4,4,West,1539.0,15.0,249.0,497.0,-8,Unknown,0,12498.243,,,,True
+6,2,4,West,2019.0,20.0,182.0,206.0,-8,Unknown,0,12498.243,,,,True
+6,6,4,West,1945.0,19.0,134.0,383.0,-8,Unknown,0,12498.243,,,,True
+6,6,4,West,1454.0,14.0,282.0,349.0,-8,Unknown,0,12498.243,,,,True
+6,3,4,West,1554.0,15.0,182.0,343.0,-8,Unknown,0,12498.243,,,,True
+6,3,4,West,1430.0,14.0,156.0,281.0,-8,Unknown,0,12498.243,,,,True
+6,5,4,West,1031.0,10.0,119.0,304.0,-8,Unknown,0,12498.243,,,,True
+7,1,4,West,1310.0,13.0,246.0,310.0,-8,Unknown,0,12498.243,,,,True
+7,7,4,West,1910.0,19.0,178.0,440.0,-8,Unknown,0,12498.243,,,,True
+6,4,4,West,1716.0,17.0,162.0,389.0,-8,Unknown,0,12498.243,,,,True
+6,5,4,West,1222.0,12.0,91.0,260.0,-8,Unknown,0,12498.243,,,,True
+6,2,4,West,1624.0,16.0,98.0,127.0,-8,Unknown,0,12498.243,,,,True
+6,2,4,West,1518.0,15.0,280.0,420.0,-8,Unknown,0,12498.243,,,,True
+6,7,4,West,2122.0,21.0,269.0,339.0,-8,Unknown,0,12498.243,,,,True
+6,2,4,West,1758.0,17.0,385.0,,-8,Unknown,0,12498.243,,,,True
+11,4,4,West,729.0,7.0,91.0,273.0,3,Urgent,0,6563.4556,,,,True
+2,2,4,West,1158.0,11.0,313.0,1801.0,2,Emergent,0,3109.7803,,,,True
+2,3,4,West,244.0,2.0,115.0,249.0,3,Urgent,0,3109.7803,,,,True
+2,3,4,West,1631.0,16.0,283.0,1841.0,3,Urgent,0,3109.7803,,,,True
+2,5,4,West,2150.0,21.0,168.0,418.0,3,Urgent,0,3109.7803,,,,True
+2,6,4,West,1853.0,18.0,320.0,739.0,3,Urgent,0,3109.7803,,,,True
+2,7,4,West,1353.0,13.0,164.0,553.0,3,Urgent,0,3109.7803,,,,True
+2,1,4,West,1122.0,11.0,136.0,612.0,3,Urgent,0,3109.7803,,,,True
+2,3,4,West,1530.0,15.0,272.0,396.0,3,Urgent,0,3109.7803,,,,True
+2,3,4,West,2106.0,21.0,227.0,977.0,3,Urgent,0,3109.7803,,,,True
+2,5,4,West,2000.0,20.0,321.0,555.0,3,Urgent,0,3109.7803,,,,True
+2,6,4,West,831.0,8.0,147.0,301.0,3,Urgent,0,3109.7803,,,,True
+2,6,4,West,1245.0,12.0,139.0,518.0,3,Urgent,0,3109.7803,,,,True
+2,1,4,West,1621.0,16.0,411.0,498.0,3,Urgent,0,3109.7803,,,,True
+2,1,4,West,1700.0,17.0,172.0,1046.0,3,Urgent,0,3109.7803,,,,True
+3,4,4,West,1630.0,16.0,92.0,117.0,3,Urgent,0,3109.7803,,,,True
+3,5,4,West,1207.0,12.0,174.0,639.0,3,Urgent,1,3109.7803,1.0,Home/Residence,206.0,True
+3,7,4,West,448.0,4.0,144.0,728.0,3,Urgent,1,3109.7803,1.0,Home/Residence,357.0,True
+3,1,4,West,1022.0,10.0,310.0,758.0,3,Urgent,0,3109.7803,,,,True
+3,2,4,West,1602.0,16.0,321.0,1929.0,3,Urgent,1,3109.7803,1.0,Home/Residence,1102.0,True
+3,3,4,West,1134.0,11.0,219.0,577.0,3,Urgent,0,3109.7803,,,,True
+3,4,4,West,47.0,0.0,159.0,1221.0,3,Urgent,1,3109.7803,1.0,Home/Residence,748.0,True
+3,4,4,West,1316.0,13.0,96.0,140.0,4,Semi-Urgent,0,3109.7803,,,,True
+3,6,4,West,1328.0,13.0,118.0,407.0,3,Urgent,0,3109.7803,,,,True
+3,6,4,West,1934.0,19.0,205.0,557.0,3,Urgent,0,3109.7803,,,,True
+3,7,4,West,2045.0,20.0,205.0,226.0,5,Nonurgent,0,3109.7803,,,,True
+2,2,4,West,2129.0,21.0,153.0,190.0,5,Nonurgent,0,1972.3444,,,,True
+3,4,4,West,1223.0,12.0,174.0,184.0,3,Urgent,0,1972.3444,,,,True
+3,4,4,West,1950.0,19.0,149.0,182.0,4,Semi-Urgent,0,1972.3444,,,,True
+3,6,4,West,1311.0,13.0,151.0,331.0,4,Semi-Urgent,0,1972.3444,,,,True
+6,2,4,West,1946.0,19.0,121.0,547.0,3,Urgent,0,3905.3767,,,,True
+6,4,4,West,604.0,6.0,97.0,666.0,3,Urgent,0,3905.3767,,,,True
+6,4,4,West,2019.0,20.0,139.0,292.0,2,Emergent,0,3905.3767,,,,True
+6,6,4,West,1147.0,11.0,109.0,191.0,3,Urgent,0,3905.3767,,,,True
+6,7,4,West,1625.0,16.0,346.0,761.0,3,Urgent,1,3905.3767,1.0,Home/Residence,126.0,True
+6,4,4,West,1930.0,19.0,103.0,353.0,4,Semi-Urgent,0,3905.3767,,,,True
+6,4,4,West,403.0,4.0,91.0,2262.0,3,Urgent,1,355.1452,1.0,Home/Residence,130.0,True
+6,6,4,West,1209.0,12.0,113.0,4266.0,4,Semi-Urgent,0,355.1452,,,,True
+6,5,4,West,1630.0,16.0,143.0,,3,Urgent,0,355.1452,,,,True
+6,6,4,West,1938.0,19.0,126.0,2777.0,3,Urgent,1,355.1452,1.0,Home/Residence,13.0,True
+11,6,4,West,1843.0,18.0,223.0,286.0,-9,Blank,0,18591.7,,,,True
+11,2,4,West,956.0,9.0,105.0,203.0,4,Semi-Urgent,0,10328.722,,,,True

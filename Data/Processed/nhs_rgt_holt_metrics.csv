@@ -1,0 +1,4 @@
+horizon_months,model,MAE,RMSE,MAPE_percent,mean_error
+1,Holt Additive Trend,494.45,592.93,4.5,-66.54
+2,Holt Additive Trend,536.51,641.28,4.9,-108.73
+3,Holt Additive Trend,526.68,655.67,4.81,-150.78

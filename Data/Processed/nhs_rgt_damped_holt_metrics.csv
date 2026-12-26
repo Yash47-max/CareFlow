@@ -1,0 +1,4 @@
+horizon_months,model,MAE,RMSE,MAPE_percent,mean_error
+1,Damped Holt Additive Trend,493.45,593.87,4.49,-75.47
+2,Damped Holt Additive Trend,541.95,644.8,4.94,-123.58
+3,Damped Holt Additive Trend,534.62,660.5,4.88,-171.19
