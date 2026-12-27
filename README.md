@@ -1,3 +1,5 @@
+![CareFlow Project](assets/project-thumbnail.png)
+
 # CareFlow
 ### AI-Powered Hospital Operations Intelligence & Decision Support System
 
