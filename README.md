@@ -467,6 +467,7 @@ B.Tech Electronics and Telecommunication Engineering Student
 
 Interested in Data Analytics, Business Intelligence, Data Engineering, and AI-powered applications.
 
+
 **GitHub:** [Yash47-max](https://github.com/Yash47-max)
 
 **Other Project:** [Olist E-Commerce Analytics](https://github.com/Yash47-max/olist-ecommerce-analytics)
